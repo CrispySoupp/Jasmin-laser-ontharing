@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prijzen Laserontharing Lommel | Jasmin Laser Ontharing</title>
+  <meta name="description" content="Bekijk de prijzen voor laserontharing bij Jasmin Laser Ontharing in Lommel. Tarieven per zone voor vrouwen en mannen, intieme zones en full body pakketten." />
+  <link rel="canonical" href="https://jasminlaserontharing.be/prijzen" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'rose-dust': '#C17A6F',
+            'gold-soft': '#C9A96E',
+            'gold-light': '#E8D5A3',
+            cream: { DEFAULT: '#FAF5F0', dark: '#F2EAE0' },
+            'brown-warm': '#6B4C3B',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    html { scroll-behavior: smooth; }
+
+    /* ── NAV ── */
+    .nav-link { position: relative; }
+    .nav-link::after { content:''; position:absolute; bottom:-2px; left:0; width:0; height:1px; background:#C17A6F; transition:width .3s ease; }
+    .nav-link:hover::after { width:100%; }
+    .nav-dropdown { position: relative; }
+    .nav-dropdown-menu { position:absolute; top:calc(100% + 10px); left:-12px; min-width:210px; background:#fff; border:1px solid #F2EAE0; border-radius:2px; box-shadow:0 8px 28px rgba(107,76,59,.1); opacity:0; visibility:hidden; transition:opacity .18s ease,visibility .18s ease,transform .18s ease; transform:translateY(-4px); z-index:100; }
+    .nav-dropdown:hover .nav-dropdown-menu, .nav-dropdown:focus-within .nav-dropdown-menu { opacity:1; visibility:visible; transform:translateY(0); }
+    .nav-dropdown-menu a { display:block; padding:.6rem 1rem; font-size:.8rem; color:#6B4C3B; border-bottom:1px solid #F2EAE0; transition:background .15s ease,color .15s ease; }
+    .nav-dropdown-menu a:last-child { border-bottom:none; }
+    .nav-dropdown-menu a:hover { background:#FAF5F0; color:#C17A6F; }
+    .nav-dropdown-menu a:focus-visible { outline:2px solid #C17A6F; outline-offset:-2px; }
+    .nav-dropdown-btn { background:none; border:none; cursor:pointer; font-family:'Inter',sans-serif; font-weight:500; font-size:.875rem; color:rgba(107,76,59,.8); display:flex; align-items:center; gap:3px; padding:0; }
+    .nav-dropdown-btn:hover { color:#C17A6F; }
+    .nav-dropdown-btn:focus-visible { outline:2px solid #C17A6F; outline-offset:3px; border-radius:2px; }
+    .nav-dropdown-btn svg { transition:transform .2s ease; }
+    .nav-dropdown:hover .nav-dropdown-btn svg, .nav-dropdown:focus-within .nav-dropdown-btn svg { transform:rotate(180deg); }
+
+    /* ── BUTTONS ── */
+    .btn-primary { background:#C17A6F; color:#fff; padding:.875rem 2rem; border-radius:2px; font-family:'Inter',sans-serif; font-weight:500; font-size:.9rem; letter-spacing:.06em; text-transform:uppercase; display:inline-block; transition:background .25s ease,transform .15s ease,box-shadow .25s ease; }
+    .btn-primary:hover { background:#A5665C; transform:translateY(-1px); box-shadow:0 4px 16px rgba(193,122,111,.35); }
+    .btn-primary:active { transform:translateY(0); }
+    .btn-primary:focus-visible { outline:2px solid #C17A6F; outline-offset:3px; }
+    .btn-outline { border:1px solid #C17A6F; color:#C17A6F; padding:.875rem 2rem; border-radius:2px; font-family:'Inter',sans-serif; font-weight:500; font-size:.9rem; letter-spacing:.06em; text-transform:uppercase; display:inline-block; transition:background .25s ease,color .25s ease,transform .15s ease; }
+    .btn-outline:hover { background:#C17A6F; color:#fff; transform:translateY(-1px); }
+    .btn-outline:active { transform:translateY(0); }
+    .btn-outline:focus-visible { outline:2px solid #C17A6F; outline-offset:3px; }
+
+    /* ── DIVIDER ── */
+    .divider-gold { width:48px; height:1px; background:linear-gradient(90deg,transparent,#C9A96E,transparent); }
+
+    /* ── GENDER TOGGLE ── */
+    .gender-toggle { display:flex; background:#F2EAE0; border-radius:3px; padding:4px; gap:4px; }
+    .gender-btn { flex:1; padding:.6rem 1.5rem; border-radius:2px; font-family:'Inter',sans-serif; font-size:.82rem; font-weight:500; letter-spacing:.05em; text-transform:uppercase; cursor:pointer; border:none; background:transparent; color:#6B4C3B; opacity:.55; transition:background .2s ease,opacity .2s ease,box-shadow .2s ease; }
+    .gender-btn.active { background:#fff; color:#C17A6F; opacity:1; box-shadow:0 1px 6px rgba(107,76,59,.12); }
+    .gender-btn:hover:not(.active) { opacity:.8; }
+    .gender-btn:focus-visible { outline:2px solid #C17A6F; outline-offset:2px; }
+
+    /* ── ZONE TABS ── */
+    .zone-tabs { display:flex; gap:0; border-bottom:2px solid #F2EAE0; }
+    .zone-tab { padding:.65rem 1.25rem; font-family:'Inter',sans-serif; font-size:.8rem; font-weight:500; letter-spacing:.04em; text-transform:uppercase; cursor:pointer; border:none; background:transparent; color:#6B4C3B; opacity:.5; position:relative; transition:opacity .2s ease,color .2s ease; white-space:nowrap; }
+    .zone-tab::after { content:''; position:absolute; bottom:-2px; left:0; width:0; height:2px; background:#C17A6F; transition:width .25s ease; }
+    .zone-tab.active { opacity:1; color:#C17A6F; }
+    .zone-tab.active::after { width:100%; }
+    .zone-tab:hover:not(.active) { opacity:.75; }
+    .zone-tab:focus-visible { outline:2px solid #C17A6F; outline-offset:2px; }
+
+    /* ── PRICE ROWS ── */
+    .price-row { display:flex; align-items:center; justify-content:space-between; padding:.7rem 1.5rem; font-size:.84rem; color:#6B4C3B; border-bottom:1px solid #F2EAE0; }
+    .price-row:last-child { border-bottom:none; }
+    .price-row.alt { background:#FDFAF7; }
+    .price-tag { font-weight:500; color:#C17A6F; font-size:.8rem; white-space:nowrap; }
+    .price-note { font-size:.72rem; color:#6B4C3B; opacity:.45; margin-left:.35rem; }
+
+    /* ── INTIEME ZONES (details) ── */
+    .price-category { background:#FAF5F0; border:1px solid #E8D5A3; border-radius:2px; overflow:hidden; transition:border-color .2s ease; box-shadow:0 1px 4px rgba(107,76,59,.05); }
+    .price-category[open] { border-color:#C17A6F; border-left-width:3px; }
+    .price-cat-header { display:flex; align-items:center; justify-content:space-between; gap:.6rem; padding:1rem 1.25rem; background:#F2EAE0; border-bottom:1px solid #E8D5A3; cursor:pointer; list-style:none; transition:background .15s ease; }
+    .price-cat-header:hover { background:#EDD8C8; }
+    .price-cat-header::-webkit-details-marker { display:none; }
+    .price-cat-left { display:flex; align-items:center; gap:.6rem; }
+    .price-cat-arrow { color:#C17A6F; font-size:1.1rem; line-height:1; transition:transform .25s ease; }
+    .price-category[open] .price-cat-arrow { transform:rotate(45deg); }
+
+    /* ── FAQ ── */
+    .faq-item { background:#fff; border:1px solid #E8D5A3; border-radius:2px; overflow:hidden; transition:border-color .2s ease; }
+    .faq-item[open] { border-color:#C17A6F; border-left-width:3px; }
+    .faq-item summary { cursor:pointer; list-style:none; }
+    .faq-item summary::-webkit-details-marker { display:none; }
+    .faq-item summary:hover { background:#FAF5F0; }
+    .faq-item[open] summary .faq-icon { transform:rotate(45deg); }
+    .faq-icon { transition:transform .25s ease; }
+
+    /* ── PANEL VISIBILITY ── */
+    .panel { display:none; }
+    .panel.active { display:block; }
+
+    /* ── FULL BODY CARDS ── */
+    .fb-card { position:relative; background:#fff; border:1px solid #E8D5A3; border-radius:4px; overflow:hidden; transition:border-color .25s ease,transform .25s ease,box-shadow .25s ease; }
+    .fb-card:hover { border-color:#C17A6F; transform:translateY(-3px); box-shadow:0 8px 32px rgba(193,122,111,.15); }
+    .fb-card .badge { position:absolute; top:1rem; right:1rem; background:#C17A6F; color:#fff; font-size:.65rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; padding:.25rem .6rem; border-radius:2px; }
+
+    /* ── MOBILE NAV ── */
+    #mobile-menu { display:none; }
+    #mobile-menu.open { display:block; }
+  </style>
+</head>
+<body class="bg-[#FAF5F0] font-sans text-[#6B4C3B] antialiased">
+
+  <!-- ─── NAV ─────────────────────────────────────────────────────── -->
+  <header class="sticky top-0 z-50 bg-[#FAF5F0]/95 backdrop-blur-sm border-b border-[#E8D5A3]/40">
+    <div class="max-w-6xl mx-auto px-5 py-4 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C17A6F] rounded">
+        <img src="Brand_asset/unnamed.png" alt="Jasmin Laser Ontharing logo" class="h-11 w-11 rounded-full object-cover" />
+        <span class="font-serif text-lg text-[#6B4C3B] leading-tight hidden sm:block">
+          Jasmin<br /><span class="text-xs tracking-[.15em] text-[#C17A6F] uppercase font-sans font-medium">Laser Ontharing</span>
+        </span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-[#6B4C3B]/80" aria-label="Hoofdnavigatie">
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-btn">
+            Diensten
+            <svg width="10" height="7" viewBox="0 0 10 7" fill="none" aria-hidden="true"><path d="M1 1.5l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a href="laserontharing-vrouwen.html" role="menuitem">Laserontharing Vrouwen</a>
+            <a href="laserontharing-mannen.html" role="menuitem">Laserontharing Mannen</a>
+            <a href="laserontharing-intieme-zones.html" role="menuitem">Intieme Zones</a>
+            <a href="laserontharing-full-body.html" role="menuitem">Full Body Pakket</a>
+          </div>
+        </div>
+        <a href="prijzen.html" class="nav-link text-[#C17A6F]" aria-current="page">Prijzen</a>
+        <a href="faq.html" class="nav-link hover:text-[#C17A6F] transition-colors duration-200">FAQ</a>
+        <a href="over-ons.html" class="nav-link hover:text-[#C17A6F] transition-colors duration-200">Over ons</a>
+        <a href="contact.html" class="nav-link hover:text-[#C17A6F] transition-colors duration-200">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="mailto:info@jasminlaserontharing.be?subject=Intake%20aanvragen" class="btn-primary text-xs sm:text-sm hidden sm:inline-block" data-booking="true">Boek je afspraak</a>
+        <button id="mobile-menu-btn" class="md:hidden p-2 rounded text-[#6B4C3B] hover:text-[#C17A6F] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C17A6F]" aria-label="Menu openen">
+          <svg width="22" height="16" viewBox="0 0 22 16" fill="none"><path d="M1 1h20M1 8h20M1 15h20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="md:hidden border-t border-[#E8D5A3]/40 bg-[#FAF5F0] px-5 pb-5 pt-4">
+      <nav class="flex flex-col gap-4 text-sm font-medium text-[#6B4C3B]/80" aria-label="Mobiele navigatie">
+        <a href="laserontharing-vrouwen.html" class="hover:text-[#C17A6F] transition-colors duration-200">Laserontharing Vrouwen</a>
+        <a href="laserontharing-mannen.html" class="hover:text-[#C17A6F] transition-colors duration-200">Laserontharing Mannen</a>
+        <a href="laserontharing-intieme-zones.html" class="hover:text-[#C17A6F] transition-colors duration-200">Intieme Zones</a>
+        <a href="laserontharing-full-body.html" class="hover:text-[#C17A6F] transition-colors duration-200">Full Body Pakket</a>
+        <a href="prijzen.html" class="text-[#C17A6F]" aria-current="page">Prijzen</a>
+        <a href="faq.html" class="hover:text-[#C17A6F] transition-colors duration-200">FAQ</a>
+        <a href="over-ons.html" class="hover:text-[#C17A6F] transition-colors duration-200">Over ons</a>
+        <a href="contact.html" class="hover:text-[#C17A6F] transition-colors duration-200">Contact</a>
+        <a href="mailto:info@jasminlaserontharing.be?subject=Intake%20aanvragen" class="btn-primary text-center mt-2" data-booking="true">Boek je afspraak</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ─── BREADCRUMB ───────────────────────────────────────────────── -->
+  <div class="max-w-6xl mx-auto px-5 pt-5">
+    <nav class="text-xs text-[#6B4C3B]/50" aria-label="Breadcrumb">
+      <ol class="flex items-center gap-2">
+        <li><a href="index.html" class="hover:text-[#C17A6F] transition-colors duration-200">Home</a></li>
+        <li class="opacity-40">›</li>
+        <li class="text-[#C17A6F]">Prijzen</li>
+      </ol>
+    </nav>
+  </div>
+
+  <!-- ─── HERO ─────────────────────────────────────────────────────── -->
+  <section class="pt-8 pb-16 md:pt-12 md:pb-20 px-5" style="background:linear-gradient(135deg,#FAF5F0 0%,#F2EAE0 40%,#EDD8C8 100%)">
+    <div class="max-w-3xl mx-auto text-center">
+      <p class="text-xs tracking-[.2em] uppercase text-[#C17A6F] font-medium mb-4">Transparante tarieven · Lommel</p>
+      <h1 class="font-serif text-4xl md:text-5xl leading-[1.15] text-[#6B4C3B] mb-6">Prijzen laserontharing</h1>
+      <p class="text-base md:text-lg text-[#6B4C3B]/75 leading-relaxed mb-5 max-w-xl mx-auto">Alle tarieven worden persoonlijk besproken tijdens de gratis intake. Kies hieronder jouw profiel en zone om een idee te krijgen van wat mogelijk is.</p>
+      <p class="text-sm text-[#6B4C3B]/50 italic">Geen verrassingen — prijs wordt altijd vooraf bevestigd.</p>
+    </div>
+  </section>
+
+  <!-- ─── ZONE PRIJZEN MET GENDER TOGGLE ───────────────────────────── -->
+  <section class="py-16 px-5 bg-white" aria-labelledby="zone-prijzen-title">
+    <div class="max-w-3xl mx-auto">
+
+      <div class="text-center mb-10">
+        <p class="text-xs tracking-[.18em] uppercase text-[#C17A6F] font-medium mb-3">Per zone</p>
+        <h2 id="zone-prijzen-title" class="font-serif text-3xl text-[#6B4C3B] mb-3">Prijzen per behandelzone</h2>
+        <div class="divider-gold mx-auto mb-5"></div>
+        <p class="text-sm text-[#6B4C3B]/60 max-w-lg mx-auto leading-relaxed">Kies eerst voor wie de behandeling is. Daarna blader je per zone door het overzicht.</p>
+      </div>
+
+      <!-- Note -->
+      <div class="bg-[#FAF5F0] border border-[#E8D5A3] rounded-sm px-5 py-4 mb-8 flex gap-3 items-start">
+        <span class="text-[#C17A6F] text-base flex-shrink-0 mt-0.5">ℹ</span>
+        <p class="text-sm text-[#6B4C3B]/70 leading-relaxed">Prijzen zijn per sessie. Een traject bestaat gemiddeld uit 6–8 sessies. Pakketten en combinatiekorting worden besproken tijdens de intake.</p>
+      </div>
+
+      <!-- Gender toggle -->
+      <div class="flex justify-center mb-8">
+        <div class="gender-toggle" role="tablist" aria-label="Kies geslacht">
+          <button class="gender-btn active" id="btn-vrouwen" role="tab" aria-selected="true" aria-controls="panel-vrouwen" onclick="switchGender('vrouwen')">Vrouwen</button>
+          <button class="gender-btn" id="btn-mannen" role="tab" aria-selected="false" aria-controls="panel-mannen" onclick="switchGender('mannen')">Mannen</button>
+        </div>
+      </div>
+
+      <!-- ── VROUWEN PANEL ── -->
+      <div id="panel-vrouwen" class="panel active" role="tabpanel" aria-labelledby="btn-vrouwen">
+        <!-- Zone tabs -->
+        <div class="bg-[#FAF5F0] border border-[#E8D5A3] rounded-sm overflow-hidden">
+          <div class="zone-tabs overflow-x-auto" role="tablist" aria-label="Zone selectie vrouwen">
+            <button class="zone-tab active" id="v-tab-gezicht"    role="tab" aria-selected="true"  aria-controls="v-gezicht"     onclick="switchTab('v','gezicht')">Gezicht</button>
+            <button class="zone-tab"        id="v-tab-boven"      role="tab" aria-selected="false" aria-controls="v-boven"       onclick="switchTab('v','boven')">Bovenlichaam</button>
+            <button class="zone-tab"        id="v-tab-onder"      role="tab" aria-selected="false" aria-controls="v-onder"       onclick="switchTab('v','onder')">Onderlichaam</button>
+          </div>
+
+          <!-- Gezicht V -->
+          <div id="v-gezicht" class="panel active" role="tabpanel" aria-labelledby="v-tab-gezicht">
+            <div class="price-row"><span>Bovenlip</span><span class="price-tag">€20</span></div>
+            <div class="price-row alt"><span>Kin</span><span class="price-tag">€20</span></div>
+            <div class="price-row"><span>Bovenlip + Kin</span><span class="price-tag">€35</span></div>
+            <div class="price-row alt"><span>Wangen</span><span class="price-tag">€35</span></div>
+            <div class="price-row"><span>Volledig gelaat</span><span class="price-tag">€55</span></div>
+          </div>
+          <!-- Bovenlichaam V -->
+          <div id="v-boven" class="panel" role="tabpanel" aria-labelledby="v-tab-boven">
+            <div class="price-row"><span>Oksels</span><span class="price-tag">€35</span></div>
+            <div class="price-row alt"><span>Bovenarmen</span><span class="price-tag">€40</span></div>
+            <div class="price-row"><span>Onderarmen</span><span class="price-tag">€40</span></div>
+            <div class="price-row alt"><span>Volledige armen</span><span class="price-tag">€75</span></div>
+            <div class="price-row"><span>Handen &amp; Vingers</span><span class="price-tag">€15</span></div>
+            <div class="price-row alt"><span>Borst</span><span class="price-tag">€35</span></div>
+            <div class="price-row"><span>Buik</span><span class="price-tag">€40</span></div>
+            <div class="price-row alt"><span>Borst &amp; Buik</span><span class="price-tag">€65</span></div>
+            <div class="price-row"><span>Rug</span><span class="price-tag">€55</span></div>
+            <div class="price-row alt"><span>Rug + Schouders</span><span class="price-tag">€60</span></div>
+          </div>
+          <!-- Onderlichaam V -->
+          <div id="v-onder" class="panel" role="tabpanel" aria-labelledby="v-tab-onder">
+            <div class="price-row"><span>Onderbenen (incl. knieën)</span><span class="price-tag">€60</span></div>
+            <div class="price-row alt"><span>Bovenbenen</span><span class="price-tag">€50</span></div>
+            <div class="price-row"><span>Volledige benen</span><span class="price-tag">€95</span></div>
+            <div class="price-row alt"><span>Billen</span><span class="price-tag">€40</span></div>
+          </div>
+        </div>
+        <p class="text-xs text-[#6B4C3B]/45 mt-3 px-1">Meer info: <a href="laserontharing-vrouwen.html" class="text-[#C17A6F] hover:underline focus-visible:underline">Laserontharing vrouwen →</a></p>
+      </div>
+
+      <!-- ── MANNEN PANEL ── -->
+      <div id="panel-mannen" class="panel" role="tabpanel" aria-labelledby="btn-mannen">
+        <div class="bg-[#FAF5F0] border border-[#E8D5A3] rounded-sm overflow-hidden">
+          <div class="zone-tabs overflow-x-auto" role="tablist" aria-label="Zone selectie mannen">
+            <button class="zone-tab active" id="m-tab-gezicht"  role="tab" aria-selected="true"  aria-controls="m-gezicht"   onclick="switchTab('m','gezicht')">Gezicht</button>
+            <button class="zone-tab"        id="m-tab-boven"    role="tab" aria-selected="false" aria-controls="m-boven"     onclick="switchTab('m','boven')">Bovenlichaam</button>
+            <button class="zone-tab"        id="m-tab-onder"    role="tab" aria-selected="false" aria-controls="m-onder"     onclick="switchTab('m','onder')">Onderlichaam</button>
+          </div>
+
+          <!-- Gezicht M -->
+          <div id="m-gezicht" class="panel active" role="tabpanel" aria-labelledby="m-tab-gezicht">
+            <div class="price-row"><span>Baardlijn</span><span class="price-tag">€60</span></div>
+            <div class="price-row alt"><span>Nek</span><span class="price-tag">€50</span></div>
+            <div class="price-row"><span>Oren</span><span class="price-tag">€20</span></div>
+            <div class="price-row alt"><span>Baard (volledig)</span><span class="price-tag">€90</span></div>
+            <div class="price-row"><span>Volledig gelaat &amp; hals</span><span class="price-tag">€130</span></div>
+          </div>
+          <!-- Bovenlichaam M -->
+          <div id="m-boven" class="panel" role="tabpanel" aria-labelledby="m-tab-boven">
+            <div class="price-row"><span>Oksels</span><span class="price-tag">€55</span></div>
+            <div class="price-row alt"><span>Bovenarmen</span><span class="price-tag">€65</span></div>
+            <div class="price-row"><span>Onderarmen</span><span class="price-tag">€75</span></div>
+            <div class="price-row alt"><span>Volledige armen</span><span class="price-tag">€120</span></div>
+            <div class="price-row"><span>Borst</span><span class="price-tag">€80</span></div>
+            <div class="price-row alt"><span>Buik</span><span class="price-tag">€80</span></div>
+            <div class="price-row"><span>Rug</span><span class="price-tag">€100</span></div>
+            <div class="price-row alt"><span>Rug + Schouders</span><span class="price-tag">€120</span></div>
+          </div>
+          <!-- Onderlichaam M -->
+          <div id="m-onder" class="panel" role="tabpanel" aria-labelledby="m-tab-onder">
+            <div class="price-row"><span>Onderbenen</span><span class="price-tag">€80</span></div>
+            <div class="price-row alt"><span>Bovenbenen</span><span class="price-tag">€80</span></div>
+            <div class="price-row"><span>Volledige benen</span><span class="price-tag">€145</span></div>
+          </div>
+        </div>
+        <p class="text-xs text-[#6B4C3B]/45 mt-3 px-1">Meer info: <a href="laserontharing-mannen.html" class="text-[#C17A6F] hover:underline focus-visible:underline">Laserontharing mannen →</a></p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─── INTIEME ZONES ────────────────────────────────────────────── -->
+  <section class="py-16 px-5 bg-[#FAF5F0] border-t border-[#F2EAE0]" aria-labelledby="intiem-title">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-10">
+        <p class="text-xs tracking-[.18em] uppercase text-[#C17A6F] font-medium mb-3">Gevoelige zones</p>
+        <h2 id="intiem-title" class="font-serif text-3xl text-[#6B4C3B] mb-3">Intieme zones</h2>
+        <div class="divider-gold mx-auto mb-4"></div>
+        <p class="text-sm text-[#6B4C3B]/60 max-w-md mx-auto leading-relaxed">Behandelingen in de intieme zone worden altijd discreet en professioneel uitgevoerd in een private ruimte.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-5">
+        <!-- Vrouwen intiem -->
+        <details class="price-category" open>
+          <summary class="price-cat-header">
+            <span class="price-cat-left">
+              <span class="text-[#C17A6F] text-xs">◎</span>
+              <h3 class="font-serif text-base text-[#6B4C3B]">Intiem — Vrouwen</h3>
+            </span>
+            <span class="price-cat-arrow">+</span>
+          </summary>
+          <div>
+            <div class="price-row"><span>Bikinilijn (sliprand)</span><span class="price-tag">€50</span></div>
+            <div class="price-row alt"><span>Uitgebreide bikinilijn</span><span class="price-tag">€55</span></div>
+            <div class="price-row"><span>Brazilian (volledige bikini)</span><span class="price-tag">€65</span></div>
+            <div class="price-row alt"><span>Volledig intiem</span><span class="price-tag">€75</span></div>
+          </div>
+        </details>
+
+        <!-- Mannen intiem -->
+        <details class="price-category" open>
+          <summary class="price-cat-header">
+            <span class="price-cat-left">
+              <span class="text-[#C17A6F] text-xs">◎</span>
+              <h3 class="font-serif text-base text-[#6B4C3B]">Intiem — Mannen</h3>
+            </span>
+            <span class="price-cat-arrow">+</span>
+          </summary>
+          <div>
+            <div class="price-row"><span>Schaamstreek (basis)</span><span class="price-tag">Op aanvraag</span></div>
+            <div class="price-row alt"><span>Uitgebreid intiem</span><span class="price-tag">Op aanvraag</span></div>
+            <div class="price-row"><span>Volledig intiem</span><span class="price-tag">Op aanvraag</span></div>
+          </div>
+        </details>
+      </div>
+
+      <p class="text-xs text-[#6B4C3B]/45 mt-5 text-center">
+        Meer info &amp; voorbereiding: <a href="laserontharing-intieme-zones.html" class="text-[#C17A6F] hover:underline focus-visible:underline">Intieme zones pagina →</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ─── FULL BODY PAKKETTEN ──────────────────────────────────────── -->
+  <section class="py-20 px-5 bg-white border-t border-[#F2EAE0]" aria-labelledby="fullbody-title">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-12">
+        <p class="text-xs tracking-[.2em] uppercase text-[#C17A6F] font-medium mb-3">Meest gekozen</p>
+        <h2 id="fullbody-title" class="font-serif text-3xl md:text-4xl text-[#6B4C3B] mb-3">Full Body Pakketten</h2>
+        <div class="divider-gold mx-auto mb-5"></div>
+        <p class="text-sm text-[#6B4C3B]/65 max-w-lg mx-auto leading-relaxed">Combineer meerdere zones en betaal minder per zone. Pakketten worden op maat samengesteld — de exacte prijs bespreken we tijdens de intake.</p>
+      </div>
+
+      <!-- Decorative ribbon -->
+      <div class="relative mb-8 hidden md:block">
+        <div class="absolute inset-0 flex items-center" aria-hidden="true">
+          <div class="w-full border-t border-[#E8D5A3]"></div>
+        </div>
+        <div class="relative flex justify-center">
+          <span class="bg-white px-4 text-xs tracking-[.15em] uppercase text-[#C9A96E] font-medium">Kies jouw pakket</span>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+
+        <!-- Pakket 1: Starter -->
+        <div class="fb-card">
+          <div class="p-6 pb-4 border-b border-[#F2EAE0]">
+            <div class="w-10 h-10 rounded-full bg-[#F2EAE0] flex items-center justify-center mb-4">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <circle cx="9" cy="9" r="7" stroke="#C17A6F" stroke-width="1.4"/>
+                <path d="M6 9l2 2 4-4" stroke="#C17A6F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="font-serif text-xl text-[#6B4C3B] mb-1">Starter</h3>
+            <p class="text-xs text-[#6B4C3B]/50 leading-relaxed">2–3 zones naar keuze. Ideaal om te beginnen en te ontdekken wat laserontharing voor jou doet.</p>
+          </div>
+          <div class="p-5 space-y-2 text-sm text-[#6B4C3B]/70">
+            <div class="flex items-center gap-2"><span class="text-[#C9A96E] text-xs">◆</span> 2–3 behandelzones</div>
+            <div class="flex items-center gap-2"><span class="text-[#C9A96E] text-xs">◆</span> Pakketkorting inbegrepen</div>
+            <div class="flex items-center gap-2"><span class="text-[#C9A96E] text-xs">◆</span> Gratis intake &amp; advies</div>
+          </div>
+          <div class="px-5 pb-5">
+            <p class="text-[#C17A6F] font-serif text-lg font-medium mb-3">Op aanvraag</p>
+            <a href="mailto:info@jasminlaserontharing.be?subject=Intake%20aanvragen%20Starter%20pakket" class="btn-outline w-full text-center block text-xs" data-booking="true">Vraag prijs aan</a>
+          </div>
+        </div>
+
+        <!-- Pakket 2: Comfort — highlighted -->
+        <div class="fb-card border-[#C17A6F] border-2 shadow-[0_8px_32px_rgba(193,122,111,.18)]">
+          <div class="badge">Populair</div>
+          <div class="p-6 pb-4 border-b border-[#F2EAE0]" style="background:linear-gradient(160deg,#FAF5F0 0%,#fff 100%)">
+            <div class="w-10 h-10 rounded-full bg-[#EDD8C8] flex items-center justify-center mb-4">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <path d="M9 2l1.8 3.6L15 6.2l-3 2.9.7 4.1L9 11.1l-3.7 2.1.7-4.1-3-2.9 4.2-.6L9 2z" stroke="#C17A6F" stroke-width="1.3" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="font-serif text-xl text-[#6B4C3B] mb-1">Comfort</h3>
+            <p class="text-xs text-[#6B4C3B]/50 leading-relaxed">4–6 zones voor een uitgebreid resultaat. Het meest gekozen pakket bij onze klanten.</p>
+          </div>
+          <div class="p-5 space-y-2 text-sm text-[#6B4C3B]/70">
+            <div class="flex items-center gap-2"><span class="text-[#C9A96E] text-xs">◆</span> 4–6 behandelzones</div>
+            <div class="flex items-center gap-2"><span class="text-[#C9A96E] text-xs">◆</span> Hogere combinatiekorting</div>
+            <div class="flex items-center gap-2"><span class="text-[#C9A96E] text-xs">◆</span> Gratis intake &amp; advies</div>
+            <div class="flex items-center gap-2"><span class="text-[#C9A96E] text-xs">◆</span> Flexibel aanpasbaar</div>
+          </div>
+          <div class="px-5 pb-5">
+            <p class="text-[#C17A6F] font-serif text-lg font-medium mb-3">Op aanvraag</p>
+            <a href="mailto:info@jasminlaserontharing.be?subject=Intake%20aanvragen%20Comfort%20pakket" class="btn-primary w-full text-center block text-xs" data-booking="true">Vraag prijs aan</a>
+          </div>
+        </div>
+
+        <!-- Pakket 3: Full Body -->
+        <div class="fb-card">
+          <div class="p-6 pb-4 border-b border-[#F2EAE0]">
+            <div class="w-10 h-10 rounded-full bg-[#F2EAE0] flex items-center justify-center mb-4">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <rect x="3" y="2" width="12" height="14" rx="2" stroke="#C17A6F" stroke-width="1.4"/>
+                <path d="M6 6h6M6 9h6M6 12h4" stroke="#C17A6F" stroke-width="1.3" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="font-serif text-xl text-[#6B4C3B] mb-1">Full Body</h3>
+            <p class="text-xs text-[#6B4C3B]/50 leading-relaxed">Het complete pakket: alle zones volledig behandeld. Maximale korting, maximale comfort.</p>
+          </div>
+          <div class="p-5 space-y-2 text-sm text-[#6B4C3B]/70">
+            <div class="flex items-center gap-2"><span class="text-[#C9A96E] text-xs">◆</span> Alle zones inbegrepen</div>
+            <div class="flex items-center gap-2"><span class="text-[#C9A96E] text-xs">◆</span> Maximale combinatiekorting</div>
+            <div class="flex items-center gap-2"><span class="text-[#C9A96E] text-xs">◆</span> Gratis intake &amp; advies</div>
+            <div class="flex items-center gap-2"><span class="text-[#C9A96E] text-xs">◆</span> Persoonlijk behandelplan</div>
+          </div>
+          <div class="px-5 pb-5">
+            <p class="text-[#C17A6F] font-serif text-lg font-medium mb-3">Op aanvraag</p>
+            <a href="mailto:info@jasminlaserontharing.be?subject=Intake%20aanvragen%20Full%20Body%20pakket" class="btn-outline w-full text-center block text-xs" data-booking="true">Vraag prijs aan</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="mt-8 text-center">
+        <a href="laserontharing-full-body.html" class="text-sm text-[#C17A6F] hover:underline focus-visible:underline font-medium">Meer over full body pakketten →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PRIJSOPBOUW ──────────────────────────────────────────────── -->
+  <section class="py-16 px-5 bg-[#FAF5F0] border-t border-[#F2EAE0]" aria-labelledby="prijsuitleg-title">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-10">
+        <h2 id="prijsuitleg-title" class="font-serif text-2xl md:text-3xl text-[#6B4C3B] mb-4">Hoe wordt de prijs bepaald?</h2>
+        <div class="divider-gold mx-auto"></div>
+      </div>
+      <div class="space-y-6 text-sm text-[#6B4C3B]/70 leading-relaxed">
+        <div class="flex gap-4">
+          <div class="w-8 h-8 rounded-full bg-[#EDD8C8] flex items-center justify-center flex-shrink-0 mt-0.5">
+            <span class="text-[#C17A6F] text-xs font-semibold">1</span>
+          </div>
+          <div>
+            <p class="font-medium text-[#6B4C3B] mb-1">Behandelzone</p>
+            <p>Hoe groter de zone, hoe meer tijd en energie. Kleine zones zoals oksels of bovenlip kosten minder dan grote zones als benen of rug.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="w-8 h-8 rounded-full bg-[#EDD8C8] flex items-center justify-center flex-shrink-0 mt-0.5">
+            <span class="text-[#C17A6F] text-xs font-semibold">2</span>
+          </div>
+          <div>
+            <p class="font-medium text-[#6B4C3B] mb-1">Huidtype en haarkleur</p>
+            <p>Donker, grof haar op een lichte huid reageert het sterkst. Lichtere of fijnere haren kunnen meer sessies vragen — dit bespreken we eerlijk tijdens de intake.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="w-8 h-8 rounded-full bg-[#EDD8C8] flex items-center justify-center flex-shrink-0 mt-0.5">
+            <span class="text-[#C17A6F] text-xs font-semibold">3</span>
+          </div>
+          <div>
+            <p class="font-medium text-[#6B4C3B] mb-1">Aantal sessies</p>
+            <p>We werken met losse sessies én met vaste pakketten. Pakketten zijn voordeliger en worden tijdens de intake besproken.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="w-8 h-8 rounded-full bg-[#EDD8C8] flex items-center justify-center flex-shrink-0 mt-0.5">
+            <span class="text-[#C17A6F] text-xs font-semibold">4</span>
+          </div>
+          <div>
+            <p class="font-medium text-[#6B4C3B] mb-1">Combinatiezones</p>
+            <p>Meerdere zones tegelijk behandelen is voordeliger dan losse sessies. We stellen het plan samen op basis van jouw wensen.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FAQ ─────────────────────────────────────────────────────── -->
+  <section class="py-16 px-5 bg-white border-t border-[#F2EAE0]" aria-labelledby="faq-title">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-10">
+        <h2 id="faq-title" class="font-serif text-2xl text-[#6B4C3B] mb-4">Vragen over prijzen</h2>
+        <div class="divider-gold mx-auto"></div>
+      </div>
+      <div class="space-y-3">
+        <details class="faq-item">
+          <summary class="flex items-center justify-between px-6 py-5 gap-4">
+            <span class="text-sm font-medium text-[#6B4C3B]">Waarom staan er geen vaste prijzen op de site?</span>
+            <span class="faq-icon text-[#C17A6F] text-xl flex-shrink-0 leading-none">+</span>
+          </summary>
+          <div class="px-6 pb-5 text-sm text-[#6B4C3B]/70 leading-relaxed border-t border-[#F2EAE0] pt-4">
+            Omdat laserontharing maatwerk is. De juiste prijs hangt af van jouw huidtype, haarkleur, behandelzone en het aantal sessies. Een vaste prijs zonder intake zou oneerlijk zijn. Tijdens de gratis intake krijg je een helder en eerlijk voorstel.
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary class="flex items-center justify-between px-6 py-5 gap-4">
+            <span class="text-sm font-medium text-[#6B4C3B]">Is de intake gratis en vrijblijvend?</span>
+            <span class="faq-icon text-[#C17A6F] text-xl flex-shrink-0 leading-none">+</span>
+          </summary>
+          <div class="px-6 pb-5 text-sm text-[#6B4C3B]/70 leading-relaxed border-t border-[#F2EAE0] pt-4">
+            Ja, volledig gratis en zonder verplichtingen. We bespreken jouw wensen, bekijken de zones en geven je een realistisch beeld van traject en prijs.
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary class="flex items-center justify-between px-6 py-5 gap-4">
+            <span class="text-sm font-medium text-[#6B4C3B]">Zijn pakketten goedkoper dan losse sessies?</span>
+            <span class="faq-icon text-[#C17A6F] text-xl flex-shrink-0 leading-none">+</span>
+          </summary>
+          <div class="px-6 pb-5 text-sm text-[#6B4C3B]/70 leading-relaxed border-t border-[#F2EAE0] pt-4">
+            Ja, pakketten zijn doorgaans voordeliger. We bespreken de mogelijkheden tijdens de intake en adviseren wat het meest geschikt is voor jouw situatie.
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary class="flex items-center justify-between px-6 py-5 gap-4">
+            <span class="text-sm font-medium text-[#6B4C3B]">Worden prijzen vooraf bevestigd?</span>
+            <span class="faq-icon text-[#C17A6F] text-xl flex-shrink-0 leading-none">+</span>
+          </summary>
+          <div class="px-6 pb-5 text-sm text-[#6B4C3B]/70 leading-relaxed border-t border-[#F2EAE0] pt-4">
+            Altijd. Je start nooit met een behandeling zonder te weten wat het kost. Na de intake ontvang je een helder overzicht van traject en prijs.
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CTA ──────────────────────────────────────────────────────── -->
+  <section class="py-20 px-5" style="background:linear-gradient(135deg,#F2EAE0 0%,#EDD8C8 100%)">
+    <div class="max-w-2xl mx-auto text-center">
+      <p class="text-xs tracking-[.2em] uppercase text-[#C17A6F] font-medium mb-4">Stap 1 is altijd gratis</p>
+      <h2 class="font-serif text-3xl md:text-4xl text-[#6B4C3B] mb-5">Vraag een gratis intake aan</h2>
+      <p class="text-sm text-[#6B4C3B]/70 leading-relaxed mb-8 max-w-lg mx-auto">
+        Tijdens de intake bespreken we jouw wensen, bekijken we de zones en stellen we een persoonlijk behandelplan op — inclusief een helder prijsvoorstel.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="mailto:info@jasminlaserontharing.be?subject=Intake%20aanvragen" class="btn-primary" data-booking="true">Gratis intake aanvragen</a>
+        <a href="tel:+32489435081" class="btn-outline">Bel: +32 489 43 50 81</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ───────────────────────────────────────────────────── -->
+  <footer class="bg-[#6B4C3B] text-[#FAF5F0]/80 py-14 px-5">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10">
+      <div>
+        <div class="flex items-center gap-3 mb-5">
+          <img src="Brand_asset/unnamed.png" alt="Jasmin Laser Ontharing logo" class="h-10 w-10 rounded-full object-cover opacity-90" />
+          <span class="font-serif text-base text-[#FAF5F0]">Jasmin Laser Ontharing</span>
+        </div>
+        <p class="text-xs leading-relaxed text-[#FAF5F0]/60 max-w-xs">Professionele laserontharing in Lommel. Gespecialiseerd, persoonlijk en lokaal.</p>
+      </div>
+      <div>
+        <h3 class="font-serif text-sm text-[#FAF5F0] mb-4 tracking-wide">Contact</h3>
+        <address class="not-italic text-xs text-[#FAF5F0]/70 leading-loose space-y-1">
+          <p>Jasmin Laser Ontharing</p>
+          <p>Sperwerstraat 10</p>
+          <p>3920 Lommel, België</p>
+          <p class="mt-2"><a href="tel:+32489435081" class="hover:text-[#E8D5A3] transition-colors duration-200">+32 489 43 50 81</a></p>
+          <p><a href="mailto:info@jasminlaserontharing.be" class="hover:text-[#E8D5A3] transition-colors duration-200">info@jasminlaserontharing.be</a></p>
+        </address>
+      </div>
+      <div>
+        <h3 class="font-serif text-sm text-[#FAF5F0] mb-4 tracking-wide">Pagina's</h3>
+        <ul class="space-y-2 text-xs text-[#FAF5F0]/70">
+          <li><a href="laserontharing-vrouwen.html" class="hover:text-[#E8D5A3] transition-colors duration-200">Laserontharing Vrouwen</a></li>
+          <li><a href="laserontharing-mannen.html" class="hover:text-[#E8D5A3] transition-colors duration-200">Laserontharing Mannen</a></li>
+          <li><a href="laserontharing-intieme-zones.html" class="hover:text-[#E8D5A3] transition-colors duration-200">Intieme Zones</a></li>
+          <li><a href="laserontharing-full-body.html" class="hover:text-[#E8D5A3] transition-colors duration-200">Full Body Pakket</a></li>
+          <li class="pt-2 border-t border-[#FAF5F0]/10 mt-2"><a href="laserontharing-mol.html" class="hover:text-[#E8D5A3] transition-colors duration-200">Laserontharing Mol</a></li>
+          <li><a href="laserontharing-pelt.html" class="hover:text-[#E8D5A3] transition-colors duration-200">Laserontharing Pelt</a></li>
+          <li><a href="laserontharing-leopoldsburg.html" class="hover:text-[#E8D5A3] transition-colors duration-200">Laserontharing Leopoldsburg</a></li>
+          <li class="pt-2 border-t border-[#FAF5F0]/10 mt-2"><a href="prijzen.html" class="text-[#E8D5A3]" aria-current="page">Prijzen</a></li>
+          <li><a href="faq.html" class="hover:text-[#E8D5A3] transition-colors duration-200">FAQ</a></li>
+          <li><a href="over-ons.html" class="hover:text-[#E8D5A3] transition-colors duration-200">Over ons</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto border-t border-[#FAF5F0]/10 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#FAF5F0]/40">
+      <p>© 2026 Jasmin Laser Ontharing · Lommel</p>
+      <a href="privacybeleid.html" class="hover:text-[#FAF5F0]/70 transition-colors duration-200">Privacybeleid</a>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu
+    document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('open');
+    });
+
+    // Gender toggle
+    function switchGender(gender) {
+      ['vrouwen','mannen'].forEach(g => {
+        document.getElementById('panel-' + g).classList.toggle('active', g === gender);
+        const btn = document.getElementById('btn-' + g);
+        btn.classList.toggle('active', g === gender);
+        btn.setAttribute('aria-selected', g === gender ? 'true' : 'false');
+      });
+    }
+
+    // Zone tabs — prefix: 'v' or 'm', zone: 'gezicht'|'boven'|'onder'
+    function switchTab(prefix, zone) {
+      const zones = ['gezicht','boven','onder'];
+      zones.forEach(z => {
+        const tab = document.getElementById(prefix + '-tab-' + z);
+        const panel = document.getElementById(prefix + '-' + z);
+        const isActive = z === zone;
+        tab.classList.toggle('active', isActive);
+        tab.setAttribute('aria-selected', isActive ? 'true' : 'false');
+        panel.classList.toggle('active', isActive);
+      });
+    }
+  </script>
+
+</body>
+</html>

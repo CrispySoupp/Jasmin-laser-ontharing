@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Jasmin Laser Ontharing Lommel</title>
+  <meta name="description" content="Neem contact op met Jasmin Laser Ontharing in Lommel. Bel +32 489 43 50 81 of stuur een e-mail voor een gratis intake of afspraak." />
+  <link rel="canonical" href="https://jasminlaserontharing.be/contact" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            terracotta: { DEFAULT: '#B5503D' },
+            'rose-dust': '#C17A6F',
+            'gold-soft': '#C9A96E',
+            'gold-light': '#E8D5A3',
+            cream: { DEFAULT: '#FAF5F0', dark: '#F2EAE0' },
+            'brown-warm': '#6B4C3B',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    html { scroll-behavior: smooth; }
+    .nav-link { position: relative; }
+    .nav-link::after { content:''; position:absolute; bottom:-2px; left:0; width:0; height:1px; background:#C17A6F; transition:width .3s ease; }
+    .nav-link:hover::after { width:100%; }
+    /* ── BOOKING BUTTON STYLES ─────────────────────────────────────────
+       To update the booking button: search for data-booking="true" across
+       all pages and replace the href value with the final booking URL.
+    ─────────────────────────────────────────────────────────────────── */
+    .btn-primary { background:#C17A6F; color:#fff; padding:.875rem 2rem; border-radius:2px; font-family:'Inter',sans-serif; font-weight:500; font-size:.9rem; letter-spacing:.06em; text-transform:uppercase; display:inline-block; transition:background .25s ease,transform .15s ease,box-shadow .25s ease; }
+    .btn-primary:hover { background:#A5665C; transform:translateY(-1px); box-shadow:0 4px 16px rgba(193,122,111,.35); }
+    .btn-primary:active { transform:translateY(0); }
+    .btn-primary:focus-visible { outline:2px solid #C17A6F; outline-offset:3px; }
+    .btn-outline { border:1px solid #C17A6F; color:#C17A6F; padding:.875rem 2rem; border-radius:2px; font-family:'Inter',sans-serif; font-weight:500; font-size:.9rem; letter-spacing:.06em; text-transform:uppercase; display:inline-block; transition:background .25s ease,color .25s ease,transform .15s ease; }
+    .btn-outline:hover { background:#C17A6F; color:#fff; transform:translateY(-1px); }
+    .btn-outline:active { transform:translateY(0); }
+    .btn-outline:focus-visible { outline:2px solid #C17A6F; outline-offset:3px; }
+    .divider-gold { width:48px; height:1px; background:linear-gradient(90deg,transparent,#C9A96E,transparent); margin:0 auto; }
+    .input-field { width:100%; background:#fff; border:1px solid #E8D5A3; border-radius:2px; padding:.75rem 1rem; font-size:.875rem; color:#6B4C3B; font-family:'Inter',sans-serif; transition:border-color .2s ease, box-shadow .2s ease; outline:none; }
+    .input-field:focus { border-color:#C17A6F; box-shadow:0 0 0 3px rgba(193,122,111,.12); }
+    .input-field::placeholder { color:#B0A090; }
+      /* ── NAV DROPDOWN ──────────────────────────────────── */
+    .nav-dropdown { position: relative; }
+    .nav-dropdown-menu { position:absolute; top:calc(100%+10px); left:-12px; min-width:210px; background:#fff; border:1px solid #F2EAE0; border-radius:2px; box-shadow:0 8px 28px rgba(107,76,59,.1); opacity:0; visibility:hidden; transition:opacity .18s ease,visibility .18s ease,transform .18s ease; transform:translateY(-4px); z-index:100; }
+    .nav-dropdown:hover .nav-dropdown-menu, .nav-dropdown:focus-within .nav-dropdown-menu { opacity:1; visibility:visible; transform:translateY(0); }
+    .nav-dropdown-menu a { display:block; padding:.6rem 1rem; font-size:.8rem; color:#6B4C3B; border-bottom:1px solid #F2EAE0; transition:background .15s ease,color .15s ease; }
+    .nav-dropdown-menu a:last-child { border-bottom:none; }
+    .nav-dropdown-menu a:hover { background:#FAF5F0; color:#C17A6F; }
+    .nav-dropdown-menu a:focus-visible { outline:2px solid #C17A6F; outline-offset:-2px; }
+    .nav-dropdown-btn { background:none; border:none; cursor:pointer; font-family:'Inter',sans-serif; font-weight:500; font-size:.875rem; color:rgba(107,76,59,.8); display:flex; align-items:center; gap:3px; padding:0; }
+    .nav-dropdown-btn:hover { color:#C17A6F; }
+    .nav-dropdown-btn:focus-visible { outline:2px solid #C17A6F; outline-offset:3px; border-radius:2px; }
+    .nav-dropdown-btn svg { transition:transform .2s ease; }
+    .nav-dropdown:hover .nav-dropdown-btn svg, .nav-dropdown:focus-within .nav-dropdown-btn svg { transform:rotate(180deg); }
+    /* ── FAQ ITEMS ────────────────────────────────────────────── */
+    .faq-item { background:#fff; border:1px solid #E8D5A3; border-radius:2px; overflow:hidden; transition:border-color .2s ease; }
+    .faq-item[open] { border-color:#C17A6F; border-left-width:3px; }
+    .faq-item summary:hover { background:#FAF5F0; }
+  </style>
+</head>
+<body class="bg-cream font-sans text-[#6B4C3B] antialiased">
+
+  <!-- ─── NAV ─────────────────────────────────────────────────────── -->
+  <header class="sticky top-0 z-50 bg-cream/95 backdrop-blur-sm border-b border-[#E8D5A3]/40">
+    <div class="max-w-6xl mx-auto px-5 py-4 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C17A6F] rounded">
+        <img src="Brand_asset/unnamed.png" alt="Jasmin Laser Ontharing logo" class="h-11 w-11 rounded-full object-cover" />
+        <span class="font-serif text-lg text-[#6B4C3B] leading-tight hidden sm:block">
+          Jasmin<br /><span class="text-xs tracking-[.15em] text-[#C17A6F] uppercase font-sans font-medium">Laser Ontharing</span>
+        </span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-[#6B4C3B]/80">
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-btn">
+            Diensten
+            <svg width="10" height="7" viewBox="0 0 10 7" fill="none" aria-hidden="true"><path d="M1 1.5l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a href="laserontharing-vrouwen.html" role="menuitem">Laserontharing Vrouwen</a>
+            <a href="laserontharing-mannen.html" role="menuitem">Laserontharing Mannen</a>
+            <a href="laserontharing-intieme-zones.html" role="menuitem">Intieme Zones</a>
+            <a href="laserontharing-full-body.html" role="menuitem">Full Body Pakket</a>
+          </div>
+        </div>
+        <a href="prijzen.html" class="nav-link hover:text-[#C17A6F] transition-colors">Prijzen</a>
+        <a href="faq.html" class="nav-link hover:text-[#C17A6F] transition-colors">FAQ</a>
+        <a href="over-ons.html" class="nav-link hover:text-[#C17A6F] transition-colors">Over ons</a>
+        <a href="contact.html" class="nav-link text-[#C17A6F]" aria-current="page">Contact</a>
+      </nav>
+      <!-- BOOKING BUTTON: update href below when booking tool is ready -->
+      <a href="mailto:info@jasminlaserontharing.be?subject=Intake%20aanvragen" data-booking="true" class="btn-primary text-xs sm:text-sm">
+        Boek je afspraak
+      </a>
+    </div>
+  </header>
+
+  <!-- ─── PAGE HEADER ──────────────────────────────────────────────── -->
+  <section class="bg-[#F2EAE0] py-14 px-5 border-b border-[#E8D5A3]/40">
+    <div class="max-w-6xl mx-auto">
+      <p class="text-xs tracking-[.2em] uppercase text-[#C17A6F] font-medium mb-3">Neem contact op</p>
+      <h1 class="font-serif text-4xl md:text-5xl text-[#6B4C3B]">Contact</h1>
+    </div>
+  </section>
+
+  <!-- ─── MAIN CONTENT ─────────────────────────────────────────────── -->
+  <main class="py-16 px-5">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-14">
+
+      <!-- Left: Contact info + map -->
+      <div>
+        <h2 class="font-serif text-2xl text-[#6B4C3B] mb-6">Kom langs of neem contact op</h2>
+        <p class="text-sm text-[#6B4C3B]/70 leading-relaxed mb-8">
+          Heb je vragen over een behandeling, wil je een gratis intake aanvragen of gewoon meer informatie? Neem gerust contact op. We helpen je graag verder.
+        </p>
+
+        <!-- NAP block -->
+        <address class="not-italic space-y-4 mb-10">
+          <div class="flex gap-4 items-start">
+            <div class="w-9 h-9 rounded-full bg-[#EDD8C8] flex items-center justify-center flex-shrink-0 mt-0.5">
+              <span class="text-[#C17A6F] text-sm">⌖</span>
+            </div>
+            <div>
+              <p class="font-medium text-sm text-[#6B4C3B] mb-0.5">Adres</p>
+              <p class="text-sm text-[#6B4C3B]/70">
+                Jasmin Laser Ontharing<br />
+                Sperwerstraat 10<br />
+                3920 Lommel, België
+              </p>
+            </div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div class="w-9 h-9 rounded-full bg-[#EDD8C8] flex items-center justify-center flex-shrink-0 mt-0.5">
+              <span class="text-[#C17A6F] text-sm">☎</span>
+            </div>
+            <div>
+              <p class="font-medium text-sm text-[#6B4C3B] mb-0.5">Telefoon</p>
+              <a href="tel:+32489435081" class="text-sm text-[#C17A6F] hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C17A6F] rounded">
+                +32 489 43 50 81
+              </a>
+            </div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div class="w-9 h-9 rounded-full bg-[#EDD8C8] flex items-center justify-center flex-shrink-0 mt-0.5">
+              <span class="text-[#C17A6F] text-sm">✉</span>
+            </div>
+            <div>
+              <p class="font-medium text-sm text-[#6B4C3B] mb-0.5">E-mail</p>
+              <a href="mailto:info@jasminlaserontharing.be" class="text-sm text-[#C17A6F] hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C17A6F] rounded">
+                info@jasminlaserontharing.be
+              </a>
+            </div>
+          </div>
+        </address>
+
+        <!-- Map -->
+        <div class="rounded-sm overflow-hidden border border-[#E8D5A3]" style="height:280px;">
+          <iframe
+            title="Jasmin Laser Ontharing locatie in Lommel"
+            src="https://maps.google.com/maps?q=Sperwerstraat+10,+3920+Lommel,+Belgie&output=embed&z=15"
+            width="100%" height="280"
+            style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            aria-label="Kaart locatie Jasmin Laser Ontharing Lommel"
+          ></iframe>
+        </div>
+      </div>
+
+      <!-- Right: Intake form (mailto fallback) -->
+      <div>
+        <h2 class="font-serif text-2xl text-[#6B4C3B] mb-2">Vraag een gratis intake aan</h2>
+        <p class="text-sm text-[#6B4C3B]/65 mb-8 leading-relaxed">
+          Vul het formulier in en we nemen zo snel mogelijk contact met je op voor een vrijblijvend intakegesprek.
+        </p>
+
+        <!--
+          BOOKING FORM: This form currently uses a mailto: action as a fallback.
+          When a booking tool is ready, replace the action below (or swap this
+          entire form block) with the provider's embed code or form action URL.
+          Search for data-booking="true" to find all booking touchpoints.
+        -->
+        <form
+          action="mailto:info@jasminlaserontharing.be"
+          method="get"
+          enctype="text/plain"
+          data-booking="true"
+          class="space-y-5"
+          aria-label="Intake aanvragen formulier"
+        >
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="naam" class="block text-xs font-medium text-[#6B4C3B] mb-1.5 tracking-wide uppercase">Naam</label>
+              <input type="text" id="naam" name="naam" autocomplete="name" placeholder="Jouw naam" class="input-field" required />
+            </div>
+            <div>
+              <label for="telefoon" class="block text-xs font-medium text-[#6B4C3B] mb-1.5 tracking-wide uppercase">Telefoon</label>
+              <input type="tel" id="telefoon" name="telefoon" autocomplete="tel" placeholder="+32 ..." class="input-field" />
+            </div>
+          </div>
+          <div>
+            <label for="email" class="block text-xs font-medium text-[#6B4C3B] mb-1.5 tracking-wide uppercase">E-mail</label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="jouw@email.be" class="input-field" required />
+          </div>
+          <div>
+            <label for="zone" class="block text-xs font-medium text-[#6B4C3B] mb-1.5 tracking-wide uppercase">Gewenste zone / behandeling</label>
+            <select id="zone" name="zone" class="input-field">
+              <option value="">Selecteer een behandeling</option>
+              <option>Laserontharing Vrouwen</option>
+              <option>Laserontharing Mannen</option>
+              <option>Intieme Zones / Brazilian</option>
+              <option>Full Body Pakket</option>
+              <option>Nog niet zeker</option>
+            </select>
+          </div>
+          <div>
+            <label for="bericht" class="block text-xs font-medium text-[#6B4C3B] mb-1.5 tracking-wide uppercase">Bericht (optioneel)</label>
+            <textarea id="bericht" name="bericht" rows="4" placeholder="Jouw vragen of opmerkingen..." class="input-field resize-none"></textarea>
+          </div>
+          <button type="submit" class="btn-primary w-full text-center">
+            Verstuur aanvraag
+          </button>
+          <p class="text-xs text-[#6B4C3B]/50 text-center">We reageren binnen 1 werkdag.</p>
+        </form>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ─── FOOTER ────────────────────────────────────────────────────── -->
+  <footer class="bg-[#6B4C3B] text-[#FAF5F0]/80 py-14 px-5">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10">
+      <div>
+        <div class="flex items-center gap-3 mb-5">
+          <img src="Brand_asset/unnamed.png" alt="Jasmin Laser Ontharing logo" class="h-10 w-10 rounded-full object-cover opacity-90" />
+          <span class="font-serif text-base text-[#FAF5F0]">Jasmin Laser Ontharing</span>
+        </div>
+        <p class="text-xs leading-relaxed text-[#FAF5F0]/60 max-w-xs">Professionele laserontharing in Lommel. Gespecialiseerd, persoonlijk en lokaal.</p>
+      </div>
+      <div>
+        <h3 class="font-serif text-sm text-[#FAF5F0] mb-4 tracking-wide">Contact</h3>
+        <address class="not-italic text-xs text-[#FAF5F0]/70 leading-loose space-y-1">
+          <p>Jasmin Laser Ontharing</p>
+          <p>Sperwerstraat 10</p>
+          <p>3920 Lommel, België</p>
+          <p class="mt-2"><a href="tel:+32489435081" class="hover:text-[#E8D5A3] transition-colors">+32 489 43 50 81</a></p>
+          <p><a href="mailto:info@jasminlaserontharing.be" class="hover:text-[#E8D5A3] transition-colors">info@jasminlaserontharing.be</a></p>
+        </address>
+      </div>
+      <div>
+        <h3 class="font-serif text-sm text-[#FAF5F0] mb-4 tracking-wide">Diensten</h3>
+        <ul class="space-y-2 text-xs text-[#FAF5F0]/70">
+          <li><a href="laserontharing-vrouwen.html" class="hover:text-[#E8D5A3] transition-colors">Laserontharing Vrouwen</a></li>
+          <li><a href="laserontharing-mannen.html" class="hover:text-[#E8D5A3] transition-colors">Laserontharing Mannen</a></li>
+          <li><a href="laserontharing-intieme-zones.html" class="hover:text-[#E8D5A3] transition-colors">Intieme Zones</a></li>
+          <li><a href="laserontharing-full-body.html" class="hover:text-[#E8D5A3] transition-colors">Full Body Pakket</a></li>
+          <li class="pt-2 border-t border-[#FAF5F0]/10 mt-2"><a href="laserontharing-mol.html" class="hover:text-[#E8D5A3] transition-colors">Laserontharing Mol</a></li>
+          <li><a href="laserontharing-pelt.html" class="hover:text-[#E8D5A3] transition-colors">Laserontharing Pelt</a></li>
+          <li><a href="laserontharing-leopoldsburg.html" class="hover:text-[#E8D5A3] transition-colors">Laserontharing Leopoldsburg</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto border-t border-[#FAF5F0]/10 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#FAF5F0]/40">
+      <p>© 2026 Jasmin Laser Ontharing · Lommel</p>
+      <a href="privacybeleid.html" class="hover:text-[#FAF5F0]/70 transition-colors">Privacybeleid</a>
+    </div>
+  </footer>
+
+</body>
+</html>
