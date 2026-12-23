@@ -6,29 +6,8 @@
   <title>Laserontharing Mol | Jasmin Laser Ontharing Lommel</title>
   <meta name="description" content="Laserontharing voor klanten uit Mol. Jasmin Laser Ontharing in Lommel — op ±25 min rijden van Mol. Definitieve haarreductie op maat. Gratis intake aanvragen." />
   <link rel="canonical" href="https://jasminlaserontharing.be/laserontharing-mol" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            'rose-dust': '#C17A6F',
-            'gold-soft': '#C9A96E',
-            'gold-light': '#E8D5A3',
-            cream: { DEFAULT: '#FAF5F0', dark: '#F2EAE0' },
-            'brown-warm': '#6B4C3B',
-          },
-          fontFamily: {
-            serif: ['"Playfair Display"', 'Georgia', 'serif'],
-            sans: ['"Inter"', 'system-ui', 'sans-serif'],
-          }
-        }
-      }
-    }
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/tailwind.css" />
+  <link rel="stylesheet" href="/assets/fonts.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -47,14 +26,14 @@
   <style>
     html { scroll-behavior: smooth; }
     .nav-link { position: relative; }
-    .nav-link::after { content:''; position:absolute; bottom:-2px; left:0; width:0; height:1px; background:#C17A6F; transition:width .3s ease; }
+    .nav-link::after { content:''; position:absolute; bottom:-2px; left:0; width:0; height:1px; background:#9C5C52; transition:width .3s ease; }
     .nav-link:hover::after { width:100%; }
-    .btn-primary { background:#C17A6F; color:#fff; padding:.875rem 2rem; border-radius:2px; font-family:'Inter',sans-serif; font-weight:500; font-size:.9rem; letter-spacing:.06em; text-transform:uppercase; display:inline-block; transition:background .25s ease,transform .15s ease,box-shadow .25s ease; }
+    .btn-primary { background:#9C5C52; color:#fff; padding:.875rem 2rem; border-radius:2px; font-family:'Inter',sans-serif; font-weight:500; font-size:.9rem; letter-spacing:.06em; text-transform:uppercase; display:inline-block; transition:background .25s ease,transform .15s ease,box-shadow .25s ease; }
     .btn-primary:hover { background:#A5665C; transform:translateY(-1px); box-shadow:0 4px 16px rgba(193,122,111,.35); }
     .btn-primary:active { transform:translateY(0); }
     .btn-primary:focus-visible { outline:2px solid #C17A6F; outline-offset:3px; }
-    .btn-outline { border:1px solid #C17A6F; color:#C17A6F; padding:.875rem 2rem; border-radius:2px; font-family:'Inter',sans-serif; font-weight:500; font-size:.9rem; letter-spacing:.06em; text-transform:uppercase; display:inline-block; transition:background .25s ease,color .25s ease,transform .15s ease; }
-    .btn-outline:hover { background:#C17A6F; color:#fff; transform:translateY(-1px); }
+    .btn-outline { border:1px solid #C17A6F; color:#9C5C52; padding:.875rem 2rem; border-radius:2px; font-family:'Inter',sans-serif; font-weight:500; font-size:.9rem; letter-spacing:.06em; text-transform:uppercase; display:inline-block; transition:background .25s ease,color .25s ease,transform .15s ease; }
+    .btn-outline:hover { background:#9C5C52; color:#fff; transform:translateY(-1px); }
     .btn-outline:active { transform:translateY(0); }
     .btn-outline:focus-visible { outline:2px solid #C17A6F; outline-offset:3px; }
     .divider-gold { width:48px; height:1px; background:linear-gradient(90deg,transparent,#C9A96E,transparent); }
@@ -71,59 +50,64 @@
     .nav-dropdown:hover .nav-dropdown-menu, .nav-dropdown:focus-within .nav-dropdown-menu { opacity:1; visibility:visible; transform:translateY(0); }
     .nav-dropdown-menu a { display:block; padding:.6rem 1rem; font-size:.8rem; color:#6B4C3B; border-bottom:1px solid #F2EAE0; transition:background .15s ease,color .15s ease; }
     .nav-dropdown-menu a:last-child { border-bottom:none; }
-    .nav-dropdown-menu a:hover { background:#FAF5F0; color:#C17A6F; }
+    .nav-dropdown-menu a:hover { background:#FAF5F0; color:#9C5C52; }
     .nav-dropdown-menu a:focus-visible { outline:2px solid #C17A6F; outline-offset:-2px; }
     .nav-dropdown-btn { background:none; border:none; cursor:pointer; font-family:'Inter',sans-serif; font-weight:500; font-size:.875rem; color:rgba(107,76,59,.8); display:flex; align-items:center; gap:3px; padding:0; }
-    .nav-dropdown-btn:hover { color:#C17A6F; }
+    .nav-dropdown-btn:hover { color:#9C5C52; }
     .nav-dropdown-btn:focus-visible { outline:2px solid #C17A6F; outline-offset:3px; border-radius:2px; }
     .nav-dropdown-btn svg { transition:transform .2s ease; }
     .nav-dropdown:hover .nav-dropdown-btn svg, .nav-dropdown:focus-within .nav-dropdown-btn svg { transform:rotate(180deg); }
     /* ── FAQ ITEMS ────────────────────────────────────────────── */
     .faq-item { background:#fff; border:1px solid #E8D5A3; border-radius:2px; overflow:hidden; transition:border-color .2s ease; }
-    .faq-item[open] { border-color:#C17A6F; border-left-width:3px; }
+    .faq-item[open] { border-color:#9C5C52; border-left-width:3px; }
     .faq-item summary:hover { background:#FAF5F0; }
   </style>
+  <link rel="icon" href="/Brand_asset/unnamed.png" type="image/png" />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <script defer src="/assets/site.js"></script>
+  <meta property="og:title" content="Laserontharing Mol | Jasmin Laser Ontharing Lommel" />
+  <meta property="og:description" content="Laserontharing voor klanten uit Mol. Jasmin Laser Ontharing in Lommel — op ±25 min rijden van Mol. Definitieve haarreductie op maat. Gratis intake aanvragen." />
+  <meta property="og:url" content="https://jasminlaserontharing.be/laserontharing-mol" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="nl_BE" />
+<link rel="stylesheet" href="/assets/boutique.css">
 </head>
-<body class="bg-[#FAF5F0] font-sans text-[#6B4C3B] antialiased">
+<body data-view="region" class="bg-[#FAF5F0] font-sans text-[#6B4C3B] antialiased">
 
   <!-- ─── NAV ─────────────────────────────────────────────────────── -->
-  <header class="sticky top-0 z-50 bg-[#FAF5F0]/95 backdrop-blur-sm border-b border-[#E8D5A3]/40">
-    <div class="max-w-6xl mx-auto px-5 py-4 flex items-center justify-between">
-      <a href="/" class="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C17A6F] rounded">
-        <img src="Brand_asset/unnamed.png" alt="Jasmin Laser Ontharing logo" class="h-11 w-11 rounded-full object-cover" />
-        <span class="font-serif text-lg text-[#6B4C3B] leading-tight hidden sm:block">
-          Jasmin<br /><span class="text-xs tracking-[.15em] text-[#C17A6F] uppercase font-sans font-medium">Laser Ontharing</span>
-        </span>
-      </a>
-      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-[#6B4C3B]/80" aria-label="Hoofdnavigatie">
-        <div class="nav-dropdown">
-          <button class="nav-dropdown-btn">
-            Diensten
-            <svg width="10" height="7" viewBox="0 0 10 7" fill="none" aria-hidden="true"><path d="M1 1.5l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-          <div class="nav-dropdown-menu" role="menu">
-            <a href="laserontharing-vrouwen.html" role="menuitem">Laserontharing Vrouwen</a>
-            <a href="laserontharing-mannen.html" role="menuitem">Laserontharing Mannen</a>
-            <a href="laserontharing-intieme-zones.html" role="menuitem">Intieme Zones</a>
-            <a href="laserontharing-full-body.html" role="menuitem">Full Body Pakket</a>
-          </div>
-        </div>
-        <a href="prijzen.html" class="nav-link hover:text-[#C17A6F] transition-colors">Prijzen</a>
-        <a href="faq.html" class="nav-link hover:text-[#C17A6F] transition-colors">FAQ</a>
-        <a href="over-ons.html" class="nav-link hover:text-[#C17A6F] transition-colors">Over ons</a>
-        <a href="contact.html" class="nav-link hover:text-[#C17A6F] transition-colors">Contact</a>
+  <a class="skip-link" href="#main-content">Naar inhoud</a>
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="site-brand" href="/" aria-label="Jasmin Laser Ontharing – home">
+      <img src="/Brand_asset/unnamed.png" alt="" width="44" height="44" />
+      <span class="brand-copy">Jasmin<span>Laser Ontharing</span></span>
+    </a>
+
+    <a class="site-book" href="/contact#intake" data-booking="true">Gratis intake</a>
+    <details class="site-nav-mobile"><summary><span class="menu-icon" aria-hidden="true"></span><span>Menu</span></summary>
+      <nav class="site-mobile-panel" aria-label="Hoofdnavigatie">
+        <a href="/">Home</a>
+        <a href="/laserontharing-vrouwen">Laserontharing vrouwen</a>
+<a href="/laserontharing-mannen">Laserontharing mannen</a>
+<a href="/laserontharing-intieme-zones">Intieme zones</a>
+<a href="/laserontharing-full-body">Full body</a>
+        <a href="/prijzen">Prijzen</a>
+<a href="/faq">FAQ</a>
+<a href="/over-ons">Over ons</a>
+<a href="/contact">Contact</a>
       </nav>
-      <a href="mailto:info@jasminlaserontharing.be?subject=Intake%20aanvragen" class="btn-primary text-xs sm:text-sm" data-booking="true">Boek je afspraak</a>
-    </div>
-  </header>
+    </details>
+  </div>
+</header>
+<main id="main-content" tabindex="-1">
 
   <!-- ─── BREADCRUMB ───────────────────────────────────────────────── -->
   <div class="max-w-6xl mx-auto px-5 pt-5">
-    <nav class="text-xs text-[#6B4C3B]/50 mb-1" aria-label="Breadcrumb">
+    <nav class="text-xs text-[#6B4C3B]/90 mb-1" aria-label="Breadcrumb">
       <ol class="flex items-center gap-2">
-        <li><a href="/" class="hover:text-[#C17A6F] transition-colors">Home</a></li>
+        <li><a href="/" class="hover:text-[#9C5C52] transition-colors">Home</a></li>
         <li class="opacity-40">›</li>
-        <li class="text-[#C17A6F]">Laserontharing Mol</li>
+        <li class="text-[#9C5C52]">Laserontharing Mol</li>
       </ol>
     </nav>
   </div>
@@ -132,29 +116,20 @@
   <section class="pt-8 pb-20 md:pt-12 md:pb-28 px-5" style="background:linear-gradient(135deg,#FAF5F0 0%,#F2EAE0 40%,#EDD8C8 100%)" aria-labelledby="hero-h1">
     <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
       <div>
-        <p class="text-xs tracking-[.2em] uppercase text-[#C17A6F] font-medium mb-4">Klanten uit Mol welkom · ±25 min vanuit Mol</p>
+        <p class="text-xs tracking-[.2em] uppercase text-[#9C5C52] font-medium mb-4">Klanten uit Mol welkom · ±25 min vanuit Mol</p>
         <h1 id="hero-h1" class="font-serif text-4xl md:text-5xl leading-[1.15] text-[#6B4C3B] mb-6">
           Laserontharing<br /><em>Mol</em>
         </h1>
-        <p class="text-base md:text-lg text-[#6B4C3B]/75 leading-relaxed mb-8 max-w-md">
+        <p class="text-base md:text-lg text-[#6B4C3B]/90 leading-relaxed mb-8 max-w-md">
           Woon je in Mol en ben je op zoek naar professionele laserontharing? Jasmin Laser Ontharing is gevestigd in Lommel — op circa 25 minuten rijden via de N71. Veel klanten uit Mol en omgeving kiezen voor onze gespecialiseerde aanpak en persoonlijk behandelplan.
         </p>
         <div class="flex flex-col sm:flex-row gap-4">
-          <a href="mailto:info@jasminlaserontharing.be?subject=Intake%20aanvragen%20-%20Mol" class="btn-primary text-center" data-booking="true">Vraag een gratis intake aan</a>
+          <a href="/contact#intake" class="btn-primary text-center" data-booking="true">Vraag een gratis intake aan</a>
           <a href="tel:+32489435081" class="btn-outline text-center">Bel: +32 489 43 50 81</a>
         </div>
-        <p class="mt-6 text-xs text-[#6B4C3B]/50 tracking-wide">Gevestigd op Sperwerstraat 10, 3920 Lommel</p>
+        <p class="mt-6 text-xs text-[#6B4C3B]/90 tracking-wide">Gevestigd op Sperwerstraat 10, 3920 Lommel</p>
       </div>
-      <div class="hidden md:block">
-        <div class="w-full aspect-[4/5] rounded-sm overflow-hidden bg-[#EDD8C8] flex items-center justify-center relative">
-          <div class="text-center p-8">
-            <img src="Brand_asset/unnamed.png" alt="Jasmin Laser Ontharing" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover opacity-70" />
-            <p class="text-sm text-[#6B4C3B]/50 italic font-serif">Foto binnenkort beschikbaar</p>
-          </div>
-          <div class="absolute -bottom-4 -left-4 w-24 h-24 border border-[#C9A96E]/40 rounded-sm pointer-events-none"></div>
-          <div class="absolute -top-4 -right-4 w-16 h-16 border border-[#C9A96E]/30 rounded-sm pointer-events-none"></div>
-        </div>
-      </div>
+      <img class="editorial" src="/assets/images/behandelruimte-lommel.webp" width="900" height="1200" alt="De behandelruimte aan de Sperwerstraat in Lommel">
     </div>
   </section>
 
@@ -162,31 +137,31 @@
   <section class="bg-white border-y border-[#F2EAE0] py-16 px-5" aria-labelledby="why-title">
     <div class="max-w-4xl mx-auto">
       <div class="text-center mb-10">
-        <p class="text-xs tracking-[.2em] uppercase text-[#C17A6F] font-medium mb-3">Waarom klanten uit Mol naar ons komen</p>
+        <p class="text-xs tracking-[.2em] uppercase text-[#9C5C52] font-medium mb-3">Waarom klanten uit Mol naar ons komen</p>
         <h2 id="why-title" class="font-serif text-2xl md:text-3xl text-[#6B4C3B] mb-4">Gespecialiseerd en de moeite waard</h2>
         <div class="divider-gold mx-auto"></div>
       </div>
       <div class="grid sm:grid-cols-3 gap-8 text-center mt-10">
         <div>
           <div class="w-12 h-12 rounded-full bg-[#EDD8C8] flex items-center justify-center mx-auto mb-4">
-            <span class="text-[#C17A6F] text-xl font-serif">✦</span>
+            <span class="ornament" aria-hidden="true"></span>
           </div>
           <h3 class="font-serif text-base text-[#6B4C3B] mb-2">Enkel laserontharing</h3>
-          <p class="text-sm text-[#6B4C3B]/65 leading-relaxed">We zijn volledig gespecialiseerd — niet één dienst naast tientallen andere, maar onze enige focus.</p>
+          <p class="text-sm text-[#6B4C3B]/90 leading-relaxed">We zijn volledig gespecialiseerd — niet één dienst naast tientallen andere, maar onze enige focus.</p>
         </div>
         <div>
           <div class="w-12 h-12 rounded-full bg-[#EDD8C8] flex items-center justify-center mx-auto mb-4">
-            <span class="text-[#C17A6F] text-xl font-serif">✦</span>
+            <span class="ornament" aria-hidden="true"></span>
           </div>
           <h3 class="font-serif text-base text-[#6B4C3B] mb-2">Behandelplan op maat</h3>
-          <p class="text-sm text-[#6B4C3B]/65 leading-relaxed">Geen vaste formule. We stemmen elke behandeling af op jouw huidtype, haarkleur en wensen.</p>
+          <p class="text-sm text-[#6B4C3B]/90 leading-relaxed">Geen vaste formule. We stemmen elke behandeling af op jouw huidtype, haarkleur en wensen.</p>
         </div>
         <div>
           <div class="w-12 h-12 rounded-full bg-[#EDD8C8] flex items-center justify-center mx-auto mb-4">
-            <span class="text-[#C17A6F] text-xl font-serif">✦</span>
+            <span class="ornament" aria-hidden="true"></span>
           </div>
           <h3 class="font-serif text-base text-[#6B4C3B] mb-2">±25 min via de N71</h3>
-          <p class="text-sm text-[#6B4C3B]/65 leading-relaxed">Lommel ligt vlot bereikbaar vanuit Mol via de N71. Voldoende parkeergelegenheid ter plaatse.</p>
+          <p class="text-sm text-[#6B4C3B]/90 leading-relaxed">Lommel ligt vlot bereikbaar vanuit Mol via de N71. Voldoende parkeergelegenheid ter plaatse.</p>
         </div>
       </div>
     </div>
@@ -196,42 +171,42 @@
   <section class="py-20 px-5 bg-[#FAF5F0]" aria-labelledby="diensten-title">
     <div class="max-w-6xl mx-auto">
       <div class="text-center mb-12">
-        <p class="text-xs tracking-[.2em] uppercase text-[#C17A6F] font-medium mb-3">Beschikbaar voor klanten uit Mol</p>
+        <p class="text-xs tracking-[.2em] uppercase text-[#9C5C52] font-medium mb-3">Beschikbaar voor klanten uit Mol</p>
         <h2 id="diensten-title" class="font-serif text-3xl text-[#6B4C3B] mb-4">Onze behandelingen</h2>
         <div class="divider-gold mx-auto"></div>
       </div>
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-        <a href="laserontharing-vrouwen.html" class="service-card group">
+        <a href="/laserontharing-vrouwen" class="service-card group">
           <div class="w-9 h-9 rounded-full bg-[#EDD8C8] flex items-center justify-center mb-4">
-            <span class="text-[#C17A6F]">♀</span>
+            <span class="ornament" aria-hidden="true"></span>
           </div>
-          <h3 class="font-serif text-base text-[#6B4C3B] mb-2 group-hover:text-[#C17A6F] transition-colors">Laserontharing Vrouwen</h3>
-          <p class="text-xs text-[#6B4C3B]/60 leading-relaxed mb-3">Benen, oksels, bikinilijn, gelaat en meer — afgestemd op jouw wensen.</p>
-          <span class="text-xs text-[#C17A6F] font-medium tracking-wide uppercase">Meer info →</span>
+          <h3 class="font-serif text-base text-[#6B4C3B] mb-2 group-hover:text-[#9C5C52] transition-colors">Laserontharing Vrouwen</h3>
+          <p class="text-xs text-[#6B4C3B]/90 leading-relaxed mb-3">Benen, oksels, bikinilijn, gelaat en meer — afgestemd op jouw wensen.</p>
+          <span class="text-xs text-[#9C5C52] font-medium tracking-wide uppercase">Meer info →</span>
         </a>
-        <a href="laserontharing-mannen.html" class="service-card group">
+        <a href="/laserontharing-mannen" class="service-card group">
           <div class="w-9 h-9 rounded-full bg-[#EDD8C8] flex items-center justify-center mb-4">
-            <span class="text-[#C17A6F]">♂</span>
+            <span class="ornament" aria-hidden="true"></span>
           </div>
-          <h3 class="font-serif text-base text-[#6B4C3B] mb-2 group-hover:text-[#C17A6F] transition-colors">Laserontharing Mannen</h3>
-          <p class="text-xs text-[#6B4C3B]/60 leading-relaxed mb-3">Rug, borst, nek en andere zones — discreet en professioneel behandeld.</p>
-          <span class="text-xs text-[#C17A6F] font-medium tracking-wide uppercase">Meer info →</span>
+          <h3 class="font-serif text-base text-[#6B4C3B] mb-2 group-hover:text-[#9C5C52] transition-colors">Laserontharing Mannen</h3>
+          <p class="text-xs text-[#6B4C3B]/90 leading-relaxed mb-3">Rug, borst, nek en andere zones — discreet en professioneel behandeld.</p>
+          <span class="text-xs text-[#9C5C52] font-medium tracking-wide uppercase">Meer info →</span>
         </a>
-        <a href="laserontharing-intieme-zones.html" class="service-card group">
+        <a href="/laserontharing-intieme-zones" class="service-card group">
           <div class="w-9 h-9 rounded-full bg-[#EDD8C8] flex items-center justify-center mb-4">
-            <span class="text-[#C17A6F]">◇</span>
+            <span class="ornament" aria-hidden="true"></span>
           </div>
-          <h3 class="font-serif text-base text-[#6B4C3B] mb-2 group-hover:text-[#C17A6F] transition-colors">Intieme Zones</h3>
-          <p class="text-xs text-[#6B4C3B]/60 leading-relaxed mb-3">Bikinilijn, Brazilian en intieme zones — met aandacht voor comfort en discretie.</p>
-          <span class="text-xs text-[#C17A6F] font-medium tracking-wide uppercase">Meer info →</span>
+          <h3 class="font-serif text-base text-[#6B4C3B] mb-2 group-hover:text-[#9C5C52] transition-colors">Intieme Zones</h3>
+          <p class="text-xs text-[#6B4C3B]/90 leading-relaxed mb-3">Bikinilijn, Brazilian en intieme zones — met aandacht voor comfort en discretie.</p>
+          <span class="text-xs text-[#9C5C52] font-medium tracking-wide uppercase">Meer info →</span>
         </a>
-        <a href="laserontharing-full-body.html" class="service-card group">
+        <a href="/laserontharing-full-body" class="service-card group">
           <div class="w-9 h-9 rounded-full bg-[#EDD8C8] flex items-center justify-center mb-4">
-            <span class="text-[#C17A6F]">✦</span>
+            <span class="ornament" aria-hidden="true"></span>
           </div>
-          <h3 class="font-serif text-base text-[#6B4C3B] mb-2 group-hover:text-[#C17A6F] transition-colors">Full Body Pakket</h3>
-          <p class="text-xs text-[#6B4C3B]/60 leading-relaxed mb-3">Complete behandeling van hoofd tot voet — meest voordelige optie voor uitgebreide zones.</p>
-          <span class="text-xs text-[#C17A6F] font-medium tracking-wide uppercase">Meer info →</span>
+          <h3 class="font-serif text-base text-[#6B4C3B] mb-2 group-hover:text-[#9C5C52] transition-colors">Full Body Pakket</h3>
+          <p class="text-xs text-[#6B4C3B]/90 leading-relaxed mb-3">Complete behandeling van hoofd tot voet — meest voordelige optie voor uitgebreide zones.</p>
+          <span class="text-xs text-[#9C5C52] font-medium tracking-wide uppercase">Meer info →</span>
         </a>
       </div>
     </div>
@@ -241,22 +216,20 @@
   <section class="py-16 px-5 bg-white border-t border-[#F2EAE0]" aria-labelledby="route-title">
     <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-12 items-center">
       <div>
-        <p class="text-xs tracking-[.2em] uppercase text-[#C17A6F] font-medium mb-3">Hoe ons vinden vanuit Mol</p>
+        <p class="text-xs tracking-[.2em] uppercase text-[#9C5C52] font-medium mb-3">Hoe ons vinden vanuit Mol</p>
         <h2 id="route-title" class="font-serif text-2xl md:text-3xl text-[#6B4C3B] mb-5">Bereikbaar vanuit Mol</h2>
-        <p class="text-sm text-[#6B4C3B]/70 leading-relaxed mb-6">
+        <p class="text-sm text-[#6B4C3B]/90 leading-relaxed mb-6">
           Vanuit Mol rij je via de N71 richting Lommel. De route is rechtlijnig en goed bewegwijzerd — reken op circa 25 à 30 minuten. Er is gratis parkeergelegenheid bij onze locatie.
         </p>
         <address class="not-italic text-sm text-[#6B4C3B]/80 leading-loose space-y-1 border-l-2 border-[#E8D5A3] pl-4">
           <p class="font-medium text-[#6B4C3B]">Jasmin Laser Ontharing</p>
           <p>Sperwerstraat 10</p>
           <p>3920 Lommel, België</p>
-          <p class="mt-2"><a href="tel:+32489435081" class="text-[#C17A6F] hover:underline focus-visible:outline-none focus-visible:underline">+32 489 43 50 81</a></p>
-          <p><a href="mailto:info@jasminlaserontharing.be" class="text-[#C17A6F] hover:underline focus-visible:outline-none focus-visible:underline">info@jasminlaserontharing.be</a></p>
+          <p class="mt-2"><a href="tel:+32489435081" class="text-[#9C5C52] hover:underline focus-visible:outline-none focus-visible:underline">+32 489 43 50 81</a></p>
+          <p><a href="mailto:info@jasminlaserontharing.be" class="text-[#9C5C52] hover:underline focus-visible:outline-none focus-visible:underline">info@jasminlaserontharing.be</a></p>
         </address>
       </div>
-      <div class="bg-[#EDD8C8]/40 rounded-sm aspect-square flex items-center justify-center">
-        <p class="text-sm text-[#6B4C3B]/50 italic font-serif text-center px-6">Google Maps binnenkort<br />beschikbaar</p>
-      </div>
+      <div class="route-card"><p class="font-serif text-xl text-[#6B4C3B]">Vind onze praktijk</p><p class="text-sm text-[#6B4C3B]">Sperwerstraat 10 · 3920 Lommel, België</p><a class="btn-outline text-center" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sperwerstraat%2010%2C%203920%20Lommel%2C%20Belgi%C3%AB" target="_blank" rel="noopener noreferrer">Route in Google Maps</a><p class="text-xs text-[#6B4C3B]">De kaart opent op Google Maps.</p></div>
     </div>
   </section>
 
@@ -264,7 +237,7 @@
   <section class="py-20 px-5 bg-[#FAF5F0]" aria-labelledby="faq-title">
     <div class="max-w-3xl mx-auto">
       <div class="text-center mb-12">
-        <p class="text-xs tracking-[.2em] uppercase text-[#C17A6F] font-medium mb-3">Vragen van klanten uit Mol</p>
+        <p class="text-xs tracking-[.2em] uppercase text-[#9C5C52] font-medium mb-3">Vragen van klanten uit Mol</p>
         <h2 id="faq-title" class="font-serif text-3xl text-[#6B4C3B] mb-4">Veelgestelde vragen</h2>
         <div class="divider-gold mx-auto"></div>
       </div>
@@ -272,54 +245,54 @@
         <details class="faq-item bg-white border border-[#F2EAE0] rounded-sm overflow-hidden">
           <summary class="flex items-center justify-between px-6 py-5 gap-4">
             <span class="text-sm font-medium text-[#6B4C3B]">Komen jullie ook aan huis in Mol?</span>
-            <span class="faq-icon text-[#C17A6F] text-xl flex-shrink-0 leading-none">+</span>
+            <span class="faq-icon text-[#9C5C52] text-xl flex-shrink-0 leading-none">+</span>
           </summary>
-          <div class="px-6 pb-5 text-sm text-[#6B4C3B]/70 leading-relaxed border-t border-[#F2EAE0] pt-4">
+          <div class="px-6 pb-5 text-sm text-[#6B4C3B]/90 leading-relaxed border-t border-[#F2EAE0] pt-4">
             Nee, we behandelen uitsluitend in onze praktijk in Lommel. Klanten uit Mol zijn van harte welkom op ons adres: Sperwerstraat 10, 3920 Lommel.
           </div>
         </details>
         <details class="faq-item bg-white border border-[#F2EAE0] rounded-sm overflow-hidden">
           <summary class="flex items-center justify-between px-6 py-5 gap-4">
             <span class="text-sm font-medium text-[#6B4C3B]">Hoeveel sessies zijn er nodig?</span>
-            <span class="faq-icon text-[#C17A6F] text-xl flex-shrink-0 leading-none">+</span>
+            <span class="faq-icon text-[#9C5C52] text-xl flex-shrink-0 leading-none">+</span>
           </summary>
-          <div class="px-6 pb-5 text-sm text-[#6B4C3B]/70 leading-relaxed border-t border-[#F2EAE0] pt-4">
+          <div class="px-6 pb-5 text-sm text-[#6B4C3B]/90 leading-relaxed border-t border-[#F2EAE0] pt-4">
             Gemiddeld zijn er 6 tot 10 sessies nodig, afhankelijk van behandelzone, haarkleur en huidtype. Tijdens de gratis intake bespreken we wat je realistisch kan verwachten voor jouw situatie.
           </div>
         </details>
         <details class="faq-item bg-white border border-[#F2EAE0] rounded-sm overflow-hidden">
           <summary class="flex items-center justify-between px-6 py-5 gap-4">
             <span class="text-sm font-medium text-[#6B4C3B]">Wat kost laserontharing vanuit Mol?</span>
-            <span class="faq-icon text-[#C17A6F] text-xl flex-shrink-0 leading-none">+</span>
+            <span class="faq-icon text-[#9C5C52] text-xl flex-shrink-0 leading-none">+</span>
           </summary>
-          <div class="px-6 pb-5 text-sm text-[#6B4C3B]/70 leading-relaxed border-t border-[#F2EAE0] pt-4">
-            De prijs hangt af van de behandelzone en het aantal sessies. Bekijk ons <a href="prijzen.html" class="text-[#C17A6F] hover:underline">prijzenoverzicht</a> of vraag een persoonlijk voorstel aan via de gratis intake.
+          <div class="px-6 pb-5 text-sm text-[#6B4C3B]/90 leading-relaxed border-t border-[#F2EAE0] pt-4">
+            De prijs hangt af van de behandelzone en het aantal sessies. Bekijk ons <a href="/prijzen" class="text-[#9C5C52] hover:underline">prijzenoverzicht</a> of vraag een persoonlijk voorstel aan via de gratis intake.
           </div>
         </details>
         <details class="faq-item bg-white border border-[#F2EAE0] rounded-sm overflow-hidden">
           <summary class="flex items-center justify-between px-6 py-5 gap-4">
             <span class="text-sm font-medium text-[#6B4C3B]">Hoe maak ik een afspraak?</span>
-            <span class="faq-icon text-[#C17A6F] text-xl flex-shrink-0 leading-none">+</span>
+            <span class="faq-icon text-[#9C5C52] text-xl flex-shrink-0 leading-none">+</span>
           </summary>
-          <div class="px-6 pb-5 text-sm text-[#6B4C3B]/70 leading-relaxed border-t border-[#F2EAE0] pt-4">
+          <div class="px-6 pb-5 text-sm text-[#6B4C3B]/90 leading-relaxed border-t border-[#F2EAE0] pt-4">
             Via e-mail of telefoon. We starten altijd met een gratis intake om jouw situatie te bespreken en een behandelplan op te stellen — zonder verplichtingen.
           </div>
         </details>
       </div>
-      <p class="text-center mt-8 text-sm text-[#6B4C3B]/60">Meer vragen? Bekijk onze volledige <a href="faq.html" class="text-[#C17A6F] hover:underline">FAQ pagina</a>.</p>
+      <p class="text-center mt-8 text-sm text-[#6B4C3B]/90">Meer vragen? Bekijk onze volledige <a href="/faq" class="text-[#9C5C52] hover:underline">FAQ pagina</a>.</p>
     </div>
   </section>
 
   <!-- ─── CTA ──────────────────────────────────────────────────────── -->
   <section class="py-20 px-5" style="background:linear-gradient(135deg,#F2EAE0 0%,#EDD8C8 100%)" aria-labelledby="cta-title">
     <div class="max-w-2xl mx-auto text-center">
-      <p class="text-xs tracking-[.2em] uppercase text-[#C17A6F] font-medium mb-4">Klaar om te starten?</p>
+      <p class="text-xs tracking-[.2em] uppercase text-[#9C5C52] font-medium mb-4">Klaar om te starten?</p>
       <h2 id="cta-title" class="font-serif text-3xl md:text-4xl text-[#6B4C3B] mb-5">Boek je gratis intake</h2>
-      <p class="text-sm text-[#6B4C3B]/70 leading-relaxed mb-8 max-w-lg mx-auto">
+      <p class="text-sm text-[#6B4C3B]/90 leading-relaxed mb-8 max-w-lg mx-auto">
         Als klant uit Mol ben je van harte welkom in onze praktijk in Lommel. We nemen de tijd om jouw wensen te bespreken en een persoonlijk plan op te stellen — geheel vrijblijvend.
       </p>
       <div class="flex flex-col sm:flex-row gap-4 justify-center">
-        <a href="mailto:info@jasminlaserontharing.be?subject=Intake%20aanvragen%20-%20Mol" class="btn-primary" data-booking="true">Vraag een gratis intake aan</a>
+        <a href="/contact#intake" class="btn-primary" data-booking="true">Vraag een gratis intake aan</a>
         <a href="tel:+32489435081" class="btn-outline">Bel: +32 489 43 50 81</a>
       </div>
     </div>
@@ -328,28 +301,29 @@
   <!-- ─── ANDERE GEBIEDEN ──────────────────────────────────────────── -->
   <section class="py-12 px-5 bg-white border-t border-[#F2EAE0]">
     <div class="max-w-4xl mx-auto text-center">
-      <p class="text-xs tracking-[.2em] uppercase text-[#C17A6F] font-medium mb-5">We zijn ook bereikbaar vanuit</p>
+      <p class="text-xs tracking-[.2em] uppercase text-[#9C5C52] font-medium mb-5">We zijn ook bereikbaar vanuit</p>
       <div class="flex flex-wrap justify-center gap-3">
-        <a href="/" class="inline-block border border-[#E8D5A3] text-[#6B4C3B] bg-white px-5 py-2 text-sm font-medium rounded-sm hover:bg-[#C17A6F] hover:border-[#C17A6F] hover:text-white focus-visible:outline-2 focus-visible:outline-[#C17A6F] transition-colors">Lommel</a>
-        <a href="laserontharing-pelt.html" class="inline-block border border-[#E8D5A3] text-[#6B4C3B] bg-white px-5 py-2 text-sm font-medium rounded-sm hover:bg-[#C17A6F] hover:border-[#C17A6F] hover:text-white focus-visible:outline-2 focus-visible:outline-[#C17A6F] transition-colors">Pelt</a>
-        <a href="laserontharing-leopoldsburg.html" class="inline-block border border-[#E8D5A3] text-[#6B4C3B] bg-white px-5 py-2 text-sm font-medium rounded-sm hover:bg-[#C17A6F] hover:border-[#C17A6F] hover:text-white focus-visible:outline-2 focus-visible:outline-[#C17A6F] transition-colors">Leopoldsburg</a>
+        <a href="/" class="inline-block border border-[#E8D5A3] text-[#6B4C3B] bg-white px-5 py-2 text-sm font-medium rounded-sm hover:bg-[#9C5C52] hover:border-[#C17A6F] hover:text-white focus-visible:outline-2 focus-visible:outline-[#C17A6F] transition-colors">Lommel</a>
+        <a href="/laserontharing-pelt" class="inline-block border border-[#E8D5A3] text-[#6B4C3B] bg-white px-5 py-2 text-sm font-medium rounded-sm hover:bg-[#9C5C52] hover:border-[#C17A6F] hover:text-white focus-visible:outline-2 focus-visible:outline-[#C17A6F] transition-colors">Pelt</a>
+        <a href="/laserontharing-leopoldsburg" class="inline-block border border-[#E8D5A3] text-[#6B4C3B] bg-white px-5 py-2 text-sm font-medium rounded-sm hover:bg-[#9C5C52] hover:border-[#C17A6F] hover:text-white focus-visible:outline-2 focus-visible:outline-[#C17A6F] transition-colors">Leopoldsburg</a>
       </div>
     </div>
   </section>
 
   <!-- ─── FOOTER ───────────────────────────────────────────────────── -->
-  <footer class="bg-[#6B4C3B] text-[#FAF5F0]/80 py-14 px-5">
+  </main>
+<footer class="bg-[#6B4C3B] text-[#FAF5F0]/80 py-14 px-5">
     <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10">
       <div>
         <div class="flex items-center gap-3 mb-5">
-          <img src="Brand_asset/unnamed.png" alt="Jasmin Laser Ontharing logo" class="h-10 w-10 rounded-full object-cover opacity-90" />
+          <img src="/Brand_asset/unnamed.png" alt="Jasmin Laser Ontharing logo" class="h-10 w-10 rounded-full object-cover opacity-90"  width="97" height="97" />
           <span class="font-serif text-base text-[#FAF5F0]">Jasmin Laser Ontharing</span>
         </div>
-        <p class="text-xs leading-relaxed text-[#FAF5F0]/60 max-w-xs">Professionele laserontharing in Lommel. Gespecialiseerd, persoonlijk en lokaal.</p>
+        <p class="text-xs leading-relaxed text-[#FAF5F0]/90 max-w-xs">Professionele laserontharing in Lommel. Gespecialiseerd, persoonlijk en lokaal.</p>
       </div>
       <div>
         <h3 class="font-serif text-sm text-[#FAF5F0] mb-4 tracking-wide">Contact</h3>
-        <address class="not-italic text-xs text-[#FAF5F0]/70 leading-loose space-y-1">
+        <address class="not-italic text-xs text-[#FAF5F0]/90 leading-loose space-y-1">
           <p>Jasmin Laser Ontharing</p>
           <p>Sperwerstraat 10</p>
           <p>3920 Lommel, België</p>
@@ -359,23 +333,23 @@
       </div>
       <div>
         <h3 class="font-serif text-sm text-[#FAF5F0] mb-4 tracking-wide">Pagina's</h3>
-        <ul class="space-y-2 text-xs text-[#FAF5F0]/70">
-          <li><a href="laserontharing-vrouwen.html" class="hover:text-[#E8D5A3] transition-colors">Laserontharing Vrouwen</a></li>
-          <li><a href="laserontharing-mannen.html" class="hover:text-[#E8D5A3] transition-colors">Laserontharing Mannen</a></li>
-          <li><a href="laserontharing-intieme-zones.html" class="hover:text-[#E8D5A3] transition-colors">Intieme Zones</a></li>
-          <li><a href="laserontharing-full-body.html" class="hover:text-[#E8D5A3] transition-colors">Full Body Pakket</a></li>
-          <li class="pt-2 border-t border-[#FAF5F0]/10 mt-2"><a href="laserontharing-mol.html" class="text-[#E8D5A3]" aria-current="page">Laserontharing Mol</a></li>
-          <li><a href="laserontharing-pelt.html" class="hover:text-[#E8D5A3] transition-colors">Laserontharing Pelt</a></li>
-          <li><a href="laserontharing-leopoldsburg.html" class="hover:text-[#E8D5A3] transition-colors">Laserontharing Leopoldsburg</a></li>
-          <li class="pt-2 border-t border-[#FAF5F0]/10 mt-2"><a href="prijzen.html" class="hover:text-[#E8D5A3] transition-colors">Prijzen</a></li>
-          <li><a href="faq.html" class="hover:text-[#E8D5A3] transition-colors">FAQ</a></li>
-          <li><a href="over-ons.html" class="hover:text-[#E8D5A3] transition-colors">Over ons</a></li>
+        <ul class="space-y-2 text-xs text-[#FAF5F0]/90">
+          <li><a href="/laserontharing-vrouwen" class="hover:text-[#E8D5A3] transition-colors">Laserontharing Vrouwen</a></li>
+          <li><a href="/laserontharing-mannen" class="hover:text-[#E8D5A3] transition-colors">Laserontharing Mannen</a></li>
+          <li><a href="/laserontharing-intieme-zones" class="hover:text-[#E8D5A3] transition-colors">Intieme Zones</a></li>
+          <li><a href="/laserontharing-full-body" class="hover:text-[#E8D5A3] transition-colors">Full Body Pakket</a></li>
+          <li class="pt-2 border-t border-[#FAF5F0]/10 mt-2"><a href="/laserontharing-mol" class="text-[#E8D5A3]" aria-current="page">Laserontharing Mol</a></li>
+          <li><a href="/laserontharing-pelt" class="hover:text-[#E8D5A3] transition-colors">Laserontharing Pelt</a></li>
+          <li><a href="/laserontharing-leopoldsburg" class="hover:text-[#E8D5A3] transition-colors">Laserontharing Leopoldsburg</a></li>
+          <li class="pt-2 border-t border-[#FAF5F0]/10 mt-2"><a href="/prijzen" class="hover:text-[#E8D5A3] transition-colors">Prijzen</a></li>
+          <li><a href="/faq" class="hover:text-[#E8D5A3] transition-colors">FAQ</a></li>
+          <li><a href="/over-ons" class="hover:text-[#E8D5A3] transition-colors">Over ons</a></li>
         </ul>
       </div>
     </div>
-    <div class="max-w-6xl mx-auto border-t border-[#FAF5F0]/10 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#FAF5F0]/40">
+    <div class="max-w-6xl mx-auto border-t border-[#FAF5F0]/10 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#FAF5F0]/90">
       <p>© 2026 Jasmin Laser Ontharing · Lommel</p>
-      <a href="privacybeleid.html" class="hover:text-[#FAF5F0]/70 transition-colors">Privacybeleid</a>
+      <a href="/privacybeleid" class="hover:text-[#FAF5F0]/90 transition-colors">Privacybeleid</a>
     </div>
   </footer>
 

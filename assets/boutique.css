@@ -1,0 +1,189 @@
+:root {
+  --paper:#faf7f2; --ink:#302520; --accent:#8a4c42; --line:#ddcfc4;
+  --serif:"Playfair Display",Georgia,serif;
+  --width:min(88%,1280px);
+}
+html body[data-view]{background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+body[data-view] :focus-visible{outline:2px solid #783e33!important;outline-offset:2px;box-shadow:0 0 0 3px white}
+body .wrap,body .site-header-inner{width:var(--width);max-width:none;margin-inline:auto;padding-inline:0}
+body .site-header{background:var(--paper);border-color:#e6dbd2}
+body .site-header-inner{min-height:76px;gap:26px;padding-block:10px}
+.site-header .brand-copy{font:400 22px/1.1 var(--serif)}
+.site-header .brand-copy span{font-size:9px;letter-spacing:.16em;margin-top:4px}
+.site-header .site-book,body .action,body .btn-primary,.policy-page .site-book{
+ display:inline-flex;align-items:center;justify-content:center;min-height:46px;
+ padding:13px 22px;background:#874a40;color:white;border-radius:4px;
+ font:500 14px/1.4 Inter,sans-serif;letter-spacing:0;text-transform:none;
+ transition:background .22s,transform .22s
+}
+.site-header .site-book{margin-left:auto}
+.site-header .site-book:after{display:none}
+body :is(.action,.site-book,.btn-primary):hover{background:#613830;transform:translateY(-2px);color:white}
+.site-header .site-nav-mobile{display:block}
+.site-header summary{gap:10px;font:500 15px Inter,sans-serif;padding:0}
+.menu-icon{width:24px;display:grid;gap:6px}
+.menu-icon:before,.menu-icon:after{content:"";height:1.5px;background:currentColor;transition:transform .25s}
+[open] .menu-icon:before{transform:translateY(3.75px) rotate(45deg)}
+[open] .menu-icon:after{transform:translateY(-3.75px) rotate(-45deg)}
+.site-header .site-mobile-panel{
+ left:auto;right:0;width:min(430px,100%);background:var(--paper);
+ padding:16px clamp(18px,3vw,40px) 25px;box-shadow:0 22px 44px #43241624;
+ max-height:calc(100dvh - 82px);overscroll-behavior:contain
+}
+.site-header .site-mobile-panel a{font:400 clamp(19px,2vw,24px)/1.3 var(--serif);padding:11px 0;border-color:var(--line);transition:padding .2s}
+.site-header .site-mobile-panel a:is(:hover,[aria-current]){color:var(--accent);padding-left:10px;text-decoration:none}
+.site-mobile-panel a[aria-current]:after{content:"●";float:right;font-size:12px;margin:9px}
+.site-nav-mobile::details-content{transition:opacity .2s,content-visibility .2s allow-discrete;opacity:0}
+.site-nav-mobile[open]::details-content{opacity:1}
+@keyframes enter{from{opacity:0;transform:translateY(7px)}}
+.site-nav-mobile[open] a{animation:enter .24s calc(var(--order)*22ms) backwards}
+
+/* Opening and price sample */
+.intro{max-width:1600px;margin:auto;display:grid;align-items:center;padding-block:clamp(32px,3.8vw,64px)}
+.intro .wrap,.intro img{grid-area:1/1}
+.intro .copy{width:46%;padding:0}
+.intro #hero-h1{font-size:clamp(36px,4.35vw,70px);line-height:1.11;letter-spacing:-.036em}
+body main em{color:var(--accent)}
+.intro .copy>p:not(.kicker){max-width:41ch;width:96%;line-height:1.65}
+.intro img{position:static;width:58%;height:auto;aspect-ratio:16/9;justify-self:end;mask-image:linear-gradient(90deg,transparent,#000 22%);z-index:-1}
+.intro .action{min-height:52px;gap:14px}
+.all-rates{padding:10px 0;font-weight:500;color:#643c32}
+.all-rates,.sample .more{background:linear-gradient(currentColor,currentColor) left bottom / 100% 1px no-repeat;border:0;transition:background-size .3s}
+.all-rates:hover,.sample .more:hover{background-size:45% 1px}
+.benefits,.meet,#werkgebied{background:#f2ebe3}
+#diensten .treatments a{grid-template-columns:1fr auto;transition:padding .25s}
+#diensten .treatments a:hover{padding-left:10px}
+.sample dl>div{display:flex;justify-content:space-between;padding:18px;border-bottom:1px solid var(--line)}
+.sample dd{font-weight:600}
+.sample .combined,.picker .zone-combo{background:#f2e6df;border-left:3px solid #995a50}
+body .picker,body .request,body main .fb-card{border:0;border-top:2px solid #a3695d;border-radius:0;box-shadow:0 14px 42px #56332109}
+body .picker .gender-btn.active{background:#78473f}
+body .picker .gender-toggle,body .picker .gender-btn{border-radius:4px}
+.reach .direct{padding-bottom:30px}
+.reach .input-field:focus{border-color:var(--accent)}
+/* Editorial sections */
+body[data-view] h1.font-serif,body .policy-page h1,body[data-view] main #hero-h1:not(.intro h1){
+ font:400 clamp(32px,4vw,60px)/1.13 var(--serif);letter-spacing:-.035em;color:var(--ink)
+}
+body[data-view] .intro #hero-h1{font-size:clamp(36px,4.35vw,70px)}
+body main section h2.font-serif:not(#cta-title),body .policy-page h2{
+ font:400 clamp(27px,2.7vw,42px)/1.2 var(--serif);letter-spacing:-.022em;color:var(--ink)
+}
+body .divider-gold{display:none}
+body main p.text-sm{font-size:15px;line-height:1.75}
+body main section[style*="gradient"]:not(:has(.text-white)),body [aria-labelledby="hero-h1"]:not(.intro){background:#f1e9e1!important}
+body main section:has(>div>h2.text-white),body main section[aria-labelledby="cta-title"]:has(.text-white){background:#70443c!important;color:white}
+body main section:has(>div>h2.text-white) :is(h2,p){color:white!important}
+body main details{border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;box-shadow:none}
+body main summary{cursor:pointer;min-height:48px}
+body main details[open]>:not(summary){animation:enter .26s ease-out}
+body main details[open] summary{color:#7b4137;background:#f6eee7}
+body footer[class],body footer#contact{background:#302521;color:#f8eee6}
+body footer a:hover{text-decoration:underline;text-underline-offset:4px}
+body footer :focus-visible{outline-color:white!important;box-shadow:none}
+.editorial{width:min(100%,395px);justify-self:center;height:auto}
+[data-view=region] .editorial{width:min(100%,355px)}
+[data-view=service]>section:first-of-type{background:#eee3da;padding:clamp(32px,5vw,76px) 6%}
+[data-view=service]>section:first-of-type>div{max-width:1180px;margin:auto}
+[data-view=service]>section:first-of-type .btn-primary{margin-top:22px}
+[data-view=service] main section:first-child .grid>div:nth-child(2){background:white;border:0;border-top:2px solid #ad766a;padding:clamp(18px,3vw,42px)}
+:is([data-view=service],[data-view=region],[data-view=over-ons]) main .grid>.border{border:0;border-top:1px solid #ccafa1;background:transparent;border-radius:0;box-shadow:none}
+[data-view=faq] main section:first-of-type{padding-block:52px}
+[data-view=faq] main section:nth-of-type(2) a{font-size:14px;border:0;border-bottom:1px solid #bc998c;border-radius:0}
+.policy-page{max-width:790px;margin:auto;padding:clamp(40px,7vw,90px) 6%;box-sizing:content-box;line-height:1.8}
+.policy-page h2{margin:38px 0 14px}
+.policy-page h1,.policy-page p{margin-bottom:24px}
+.policy-page .intake-note{background:#f4e9e0;font-size:15px}
+[data-view="404"] main{text-align:center}
+.error-code{color:var(--accent);letter-spacing:.25em}
+.policy-page .flex{justify-content:center}
+@media(min-width:950px){
+ [data-view=service]>section:first-of-type>div{display:grid;grid-template-columns:1.1fr 1fr;gap:0 7%;align-items:center}
+ [data-view=service]>section:first-of-type nav{grid-column:1/-1}
+ [data-view=service]>section:first-of-type h1{grid-row:span 2;text-wrap:balance}
+ [data-view=service]>section:first-of-type a.btn-primary{justify-self:start}
+ [data-view=faq] main>div.max-w-3xl{max-width:1060px}
+}
+@media(max-width:1050px){
+ :root{--width:92%}
+ .intro .actions{gap:6px 16px}
+ .intro .action{padding:12px 14px}
+}
+@media(max-width:900px){
+ .intro{display:flex;flex-direction:column;padding:0}
+ .intro .copy{width:100%;padding:34px 0 26px}
+ .intro img{width:100%;mask-image:none}
+ .intro .wrap{width:88%}
+ body[data-view] .intro #hero-h1{font-size:clamp(30px,9vw,54px);margin-bottom:16px}
+ .intro .actions{margin-top:18px}
+ .intro .kicker{margin-bottom:14px}
+ .intro .copy>p:not(.kicker){width:100%;max-width:52ch}
+ .intro .action{width:auto}
+ .site-header .site-mobile-panel{right:-4vw;width:min(430px,100vw)}
+}
+@media(max-width:760px){
+ :root{--width:88%}
+ body .site-header-inner{width:94%;gap:12px;min-height:66px}
+ .site-header .brand-copy{display:block;font-size:16px}
+ .site-header .brand-copy span{font-size:7px;letter-spacing:.07em}
+ .site-header .site-brand{gap:5px}
+ .site-brand img{width:36px;height:36px}
+ .site-header .site-book{font-size:12px;padding:10px 12px;min-height:44px}
+ .site-header summary{font-size:13px;gap:6px}
+ .menu-icon{width:19px}
+ .site-header .site-mobile-panel{right:-3vw}
+ .intro .actions{justify-content:start}
+ .intro .action{width:100%}
+ .intro .all-rates{margin:auto}
+ .intro .copy{padding-bottom:18px}
+ body main p.text-sm{font-size:14px}
+ .benefits .wrap{width:94%}
+ body main summary{padding-inline:6px}
+}
+@media(max-width:360px){
+ .site-header .brand-copy span{display:none}
+ body .site-header-inner{gap:8px}
+ .intro .kicker{letter-spacing:.09em;font-size:9px}
+ .intro .action{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after,details::details-content{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+
+/* Contrast, keyboard access and small displays */
+.site-nav-mobile[open]::details-content{transition:opacity .2s}
+.site-nav-mobile:not([open]) nav{pointer-events:none}
+body [class*="text-[#9C5C52]"],body .option-card-badge{color:#804439}
+body .option-card-badge{border-color:#b58176}
+body main [class*="text-[#C9A96E]"]{color:#fff1dc}
+body[data-view] #main-content section.endcap :is(h2.font-serif,p){color:white}
+body .policy-page .site-book{margin:0}
+body .policy-page .site-book:not(:first-child){color:#713b33;background:transparent;border:1px solid #ac776c}
+body .policy-page .site-book:hover{transform:translateY(-2px);text-decoration:underline}
+body main .zone-pill-icon,body main .ornament,body main .rounded-full:has(>.ornament){display:none}
+body main .zone-pill{border-radius:0;border-width:0 0 1px;padding-inline:0}
+body main .zone-pill:hover{color:#78473f;background:#f5ece6}
+body .btn-outline,body #cta-title~div a{border-radius:4px;text-transform:none;font:500 14px/1.5 Inter,sans-serif;letter-spacing:0}
+body section:has(>div>h2.text-white) a:hover,body .endcap a:hover{background:#f9eee6;color:#633f36}
+body .sample{padding-top:20px}
+body .sample>div{max-width:49ch}
+body .intro .copy>p:not(.kicker){max-width:39ch}
+@media(min-width:761px) and (max-width:1000px){
+ 
+ body .picker{padding:18px}
+ body .picker .zone-tab{font-size:12px}
+ body .editorial{align-self:center}
+ body [aria-labelledby=hero-h1] .flex,body .reach .flex{flex-wrap:wrap}
+}
+@media(max-width:760px){
+ .policy-page .flex{flex-direction:column}
+ .intro .all-rates{min-height:44px}
+ body main #werkgebied img{aspect-ratio:1/1;object-position:center}
+ body .intro .copy>p:not(.kicker){font-size:15px}
+ body .intro .copy{padding-top:26px}
+ body .intro .actions{gap:4px}
+ body .intro .kicker{margin-bottom:13px}
+ body .intro #hero-h1{line-height:1.13}
+}
+
+

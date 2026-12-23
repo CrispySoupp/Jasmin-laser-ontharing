@@ -1,5 +1,13 @@
 {
+  "name": "jasmin-laser-ontharing",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "preview": "node scripts/preview.mjs"
+  },
   "devDependencies": {
-    "puppeteer": "^24.40.0"
+    "tailwindcss": "3.4.17"
   }
 }

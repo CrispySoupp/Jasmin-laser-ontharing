@@ -1,0 +1,274 @@
+{
+  "v-gezicht": {
+    "lip": {
+      "label": "Bovenlip",
+      "eur": 20,
+      "group": "Mond en kin"
+    },
+    "kin": {
+      "label": "Kin",
+      "eur": 20,
+      "group": "Mond en kin"
+    },
+    "wangen": {
+      "label": "Wangen",
+      "eur": 35,
+      "group": "Wangen"
+    },
+    "lip-kin": {
+      "label": "Bovenlip + kin",
+      "eur": 35,
+      "includes": [
+        "lip",
+        "kin"
+      ]
+    },
+    "gelaat": {
+      "label": "Volledig gelaat",
+      "eur": 55,
+      "includes": [
+        "lip",
+        "kin",
+        "wangen"
+      ]
+    }
+  },
+  "v-boven": {
+    "bovenarm": {
+      "label": "Bovenarmen",
+      "eur": 40,
+      "group": "Armen en handen"
+    },
+    "onderarm": {
+      "label": "Onderarmen",
+      "eur": 40,
+      "group": "Armen en handen"
+    },
+    "oksels": {
+      "label": "Oksels",
+      "eur": 35,
+      "group": "Armen en handen"
+    },
+    "handen": {
+      "label": "Handen & vingers",
+      "eur": 15,
+      "group": "Armen en handen"
+    },
+    "borst": {
+      "label": "Borst",
+      "eur": 35,
+      "group": "Borst en buik"
+    },
+    "buik": {
+      "label": "Buik",
+      "eur": 40,
+      "group": "Borst en buik"
+    },
+    "rug": {
+      "label": "Rug",
+      "eur": 55,
+      "group": "Rug en schouders"
+    },
+    "schouders": {
+      "label": "Schouders",
+      "eur": 35,
+      "group": "Rug en schouders"
+    },
+    "armen": {
+      "label": "Volledige armen",
+      "eur": 75,
+      "includes": [
+        "bovenarm",
+        "onderarm",
+        "oksels"
+      ]
+    },
+    "romp": {
+      "label": "Borst + buik",
+      "eur": 65,
+      "includes": [
+        "borst",
+        "buik"
+      ]
+    },
+    "rug-schouders": {
+      "label": "Rug + schouders",
+      "eur": 60,
+      "includes": [
+        "rug",
+        "schouders"
+      ]
+    }
+  },
+  "v-onder": {
+    "bovenbeen": {
+      "label": "Bovenbenen",
+      "eur": 50,
+      "group": "Benen en billen"
+    },
+    "onderbeen": {
+      "label": "Onderbenen (incl. knieën)",
+      "eur": 60,
+      "group": "Benen en billen"
+    },
+    "billen": {
+      "label": "Billen",
+      "eur": 40,
+      "group": "Benen en billen"
+    },
+    "benen": {
+      "label": "Volledige benen",
+      "eur": 95,
+      "includes": [
+        "bovenbeen",
+        "onderbeen"
+      ],
+      "note": "Exclusief billen."
+    }
+  },
+  "m-gezicht": {
+    "baardlijn": {
+      "label": "Baardlijn",
+      "eur": 60,
+      "group": "Baard"
+    },
+    "baard": {
+      "label": "Baard (volledig)",
+      "eur": 90,
+      "group": "Baard"
+    },
+    "nek": {
+      "label": "Nek",
+      "eur": 50,
+      "group": "Nek en oren"
+    },
+    "oren": {
+      "label": "Oren",
+      "eur": 20,
+      "group": "Nek en oren"
+    },
+    "gelaat": {
+      "label": "Volledig gelaat & hals",
+      "eur": 130,
+      "includes": [
+        "baard",
+        "nek",
+        "oren"
+      ]
+    }
+  },
+  "m-boven": {
+    "bovenarm": {
+      "label": "Bovenarmen",
+      "eur": 65,
+      "group": "Armen en oksels"
+    },
+    "onderarm": {
+      "label": "Onderarmen",
+      "eur": 75,
+      "group": "Armen en oksels"
+    },
+    "oksels": {
+      "label": "Oksels",
+      "eur": 55,
+      "group": "Armen en oksels"
+    },
+    "borst": {
+      "label": "Borst",
+      "eur": 80,
+      "group": "Borst en buik"
+    },
+    "buik": {
+      "label": "Buik",
+      "eur": 80,
+      "group": "Borst en buik"
+    },
+    "rug": {
+      "label": "Rug",
+      "eur": 100,
+      "group": "Rug en schouders"
+    },
+    "schouders": {
+      "label": "Schouders",
+      "eur": 50,
+      "group": "Rug en schouders"
+    },
+    "armen": {
+      "label": "Volledige armen",
+      "eur": 120,
+      "includes": [
+        "bovenarm",
+        "onderarm",
+        "oksels"
+      ]
+    },
+    "rug-schouders": {
+      "label": "Rug + schouders",
+      "eur": 120,
+      "includes": [
+        "rug",
+        "schouders"
+      ]
+    }
+  },
+  "m-onder": {
+    "bovenbeen": {
+      "label": "Bovenbenen",
+      "eur": 80,
+      "group": "Benen"
+    },
+    "onderbeen": {
+      "label": "Onderbenen",
+      "eur": 80,
+      "group": "Benen"
+    },
+    "benen": {
+      "label": "Volledige benen",
+      "eur": 145,
+      "includes": [
+        "bovenbeen",
+        "onderbeen"
+      ],
+      "note": "Exclusief billen."
+    }
+  },
+  "v-intiem": {
+    "slip": {
+      "label": "Bikinilijn (sliprand)",
+      "eur": 50,
+      "group": "Intiem"
+    },
+    "uitgebreid": {
+      "label": "Uitgebreide bikinilijn",
+      "eur": 55,
+      "group": "Intiem"
+    },
+    "brazilian": {
+      "label": "Brazilian (volledige bikini)",
+      "eur": 65,
+      "group": "Intiem"
+    },
+    "volledig": {
+      "label": "Volledig intiem",
+      "eur": 75,
+      "group": "Intiem"
+    }
+  },
+  "m-intiem": {
+    "basis": {
+      "label": "Schaamstreek (basis)",
+      "eur": null,
+      "group": "Intiem"
+    },
+    "uitgebreid": {
+      "label": "Uitgebreid intiem",
+      "eur": null,
+      "group": "Intiem"
+    },
+    "volledig": {
+      "label": "Volledig intiem",
+      "eur": null,
+      "group": "Intiem"
+    }
+  }
+}

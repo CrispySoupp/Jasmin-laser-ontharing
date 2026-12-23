@@ -1,0 +1,99 @@
+/* Homepage only */
+:root{--paper:#faf7f2;--ink:#292421;--accent:#734936;--accent-hover:#503325;--line:#dfcfc3;--serif:"Playfair Display",Georgia,serif}
+body.bg-cream{background:var(--paper);color:var(--ink)}
+body :focus-visible{outline:3px solid #553322!important;outline-offset:4px;box-shadow:0 0 0 5px white}
+.wrap,.site-header-inner{width:min(86%,1240px);max-width:none;margin:auto;padding-inline:0}
+.site-header-inner{min-height:84px}
+.brand-copy{font-size:23px}
+.site-book,.action{border-radius:50px;background:#6b4c3b;color:white;padding:13px 24px;font-weight:500}
+.site-book:after{content:"↗";margin-left:14px}
+.intro{position:relative;isolation:isolate}
+.intro img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:72% center}
+.copy{padding:42px 0 30px}
+.kicker{display:flex;align-items:center;gap:12px;font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#764d39;margin-bottom:18px}
+.kicker:before{content:"";width:32px;height:1px;background:#a77b62}
+#hero-h1{font:400 clamp(29px,9.3vw,56px)/1.08 var(--serif);letter-spacing:-.04em;color:#35271f;margin-bottom:22px}
+main em{color:#875540}
+.copy>p:not(.kicker),.split p:not(.kicker){color:#51453e;line-height:1.75;font-size:clamp(15px,1.14vw,17px);max-width:48ch}
+.actions,.phone,.action,.bio,.benefits p{display:flex;align-items:center;gap:10px}
+.actions{flex-wrap:wrap;margin-top:26px;gap:10px 24px;font-size:14px}
+.action{gap:20px;justify-content:center;min-height:52px}
+.action span,.treatments span{font-size:23px;line-height:1}
+.action:hover,.site-book:hover{background:#493024}
+.phone{min-height:44px;color:#563a2d;font-weight:500;white-space:nowrap}
+.phone:hover,.places a:hover{text-decoration:underline}
+main svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.benefits,.meet,#werkgebied{background:#f1e8df}
+.benefits .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 10px;padding-block:25px}
+.benefits p{font-size:12px;color:#54392a;font-weight:500}
+.benefits svg{width:24px;height:24px;stroke-width:1.3;color:#875540}
+.pad{padding-block:clamp(54px,7vw,114px)}
+.split{display:grid;gap:36px;align-items:center}
+main section h2:not(#cta-title),main #cta-title{font:400 clamp(34px,3.55vw,54px)/1.15 var(--serif);letter-spacing:-.025em;margin-bottom:23px}
+.split p+p{margin-top:16px}
+.more,.places a{display:inline-block;color:var(--accent);font-size:14px;font-weight:600;padding:10px 0}
+.more{border-bottom:1px solid #ad8b75;margin-top:18px}
+.more:after{content:" →";margin-left:12px}
+.more:hover{border-color:currentColor}
+.treatments a{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:clamp(12px,2vw,32px);border-top:1px solid var(--line);padding:24px 0}
+.treatments a:last-child{border-bottom:1px solid var(--line)}
+.treatments a:hover{color:#8c5338;background:#f6eee6}
+.treatments h3{font:400 clamp(21px,1.8vw,28px)/1.25 var(--serif)}
+.treatments i{font:italic 17px var(--serif);color:var(--accent)}
+.split .treatments p{font-size:14px;margin-top:6px}
+.portrait img,#werkgebied img{width:100%;object-fit:cover;aspect-ratio:4/5}
+.portrait img{border-radius:50% 50% 3px 3px;max-width:425px;margin:auto}
+.bio{gap:22px;margin-top:26px}
+.bio img{width:84px;height:auto}
+.bio .more{margin:0}
+figcaption{font-size:12px;color:#654f43;margin-top:10px}
+.places{display:flex;gap:16px;flex-wrap:wrap;margin:15px 0}
+#werkgebied img{max-height:520px}
+#werkgebied .route-card{padding:22px 0 0;border:none;border-top:1px solid #cbb6a5;background:none;text-align:left;align-items:start;gap:6px}
+#werkgebied .route-card p{margin:0;font-size:14px}
+#werkgebied .route-card p:first-child{font-size:22px}
+main .btn-outline{letter-spacing:0;text-transform:none;border-radius:32px;margin:10px 0}
+main .btn-outline:hover{background:#6b4c3b;color:white}
+#faq{background:var(--paper)}
+#faq details{background:none;border:none;border-bottom:1px solid var(--line)}
+#faq summary{padding-inline:6px}
+#faq .divider-gold{background:#976e56}
+section[aria-labelledby=intake-title]{background:#f1e8df}
+section[aria-labelledby=intake-title] .grid p{font-size:14px}
+section[aria-labelledby=cta-title]{background:#644635}
+#cta-title~div a{border-radius:32px;text-transform:none;letter-spacing:0}
+footer#contact{background:#352820;color:#faf7f2}
+@media(min-width:761px){
+ .intro img{position:absolute;inset:0 0 0 auto;width:72%;height:100%;z-index:-1;mask-image:linear-gradient(90deg,transparent 10%,#000 53%);object-position:70% 50%}
+ .copy{width:52%;padding:clamp(62px,6.6vw,112px) 0}
+ #hero-h1{font-size:clamp(38px,4.9vw,78px)}
+ .copy>p:not(.kicker){width:86%}
+ .split{grid-template-columns:1fr 1fr;gap:8%}
+ #diensten{grid-template-columns:.8fr 1.2fr}
+ .benefits .wrap{grid-template-columns:repeat(4,1fr);gap:0;padding:32px 0}
+ .benefits p{justify-content:center;font-size:clamp(12px,1.02vw,16px)}
+ .benefits p+p{border-left:1px solid #d5c2b5}
+}
+@media(max-width:1100px){
+ .wrap,.site-header-inner{width:92%}
+ .site-nav-desktop{gap:16px}
+ .benefits p{flex-direction:column;text-align:center}
+}
+@media(max-width:760px){
+ .wrap{width:88%}
+ .site-header-inner{min-height:68px}
+ .site-book{padding:10px 14px}
+ .site-book:after{display:none}
+ .actions{justify-content:center}
+ .action{width:100%}
+ .intro img{aspect-ratio:1.55}
+ .benefits .wrap{width:96%}
+ .portrait img{width:84%}
+ #werkgebied img{aspect-ratio:5/4}
+}
+@media(min-width:390px) and (max-width:639px){
+ .brand-copy{display:block;font-size:17px}
+ .brand-copy span{font-size:8px;letter-spacing:.06em}
+ .site-brand{gap:5px}
+}
+

@@ -1,0 +1,34 @@
+.picker:not(.tabs-ready) [role=tablist], .tabs-ready .fallback-title {display:none}
+.fallback-title {font:400 25px var(--serif);margin-top:30px}
+.picker .zone-heading {font:400 22px/1.3 var(--serif);color:#553a2b;margin:26px 0 6px}
+.picker .price-row {align-items:baseline;line-height:1.5}
+.picker .price-tag {font-size:18px;font-weight:600;line-height:1.3;color:#573825}
+.zone-combo {padding:17px 20px;background:#f6efe7;border-radius:5px;margin-top:12px}
+.picker .zone-combo .price-row {border:none;padding:0;font-weight:600;font-size:16px}
+.zone-combo p {font-size:14px;line-height:1.55;color:#51453e;margin-top:5px}
+.zone-combo p:last-child {color:#69422f;font-weight:500}
+.picker .zone-combo .price-tag {font-size:21px}
+.picker .zone-tab:focus-visible {outline-offset:-3px}
+@media(max-width:640px){
+ .zone-combo {padding:14px 12px}
+ .picker .price-tag {font-size:17px}
+ .picker .zone-combo .price-tag {font-size:19px}
+ .picker .zone-heading {font-size:20px;margin-top:22px}
+ .picker .zone-combo .price-row {font-size:15px}
+}
+
+/* Informatie over intieme zones en Full Body */
+main .treatment-link {
+  display:inline-flex; align-items:center; justify-content:center; gap:12px;
+  max-width:100%; min-height:48px; padding:12px 23px;
+  border:1px solid #6b4c3b; border-radius:40px;
+  color:#593928; font:500 15px/1.45 Inter,sans-serif;
+  text-align:center; text-wrap:balance; text-decoration:none;
+  transition:background-color .18s ease, color .18s ease;
+}
+main .treatment-link:hover {background:#6b4c3b;color:white}
+main .treatment-link:focus-visible {outline:3px solid #553322;outline-offset:4px}
+.treatment-link [aria-hidden] {font-size:20px;line-height:1}
+@media(max-width:480px) {
+  main .treatment-link {width:100%;padding:12px 14px;gap:8px;font-size:14px}
+}

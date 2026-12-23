@@ -6,29 +6,8 @@
   <title>Laserontharing Vrouwen Lommel | Jasmin Laser Ontharing</title>
   <meta name="description" content="Professionele laserontharing voor vrouwen in Lommel. Benen, oksels, bikinilijn, gelaat en meer. Behandelplan op maat. Vraag een gratis intake aan." />
   <link rel="canonical" href="https://jasminlaserontharing.be/laserontharing-vrouwen" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            'rose-dust': '#C17A6F',
-            'gold-soft': '#C9A96E',
-            'gold-light': '#E8D5A3',
-            cream: { DEFAULT: '#FAF5F0', dark: '#F2EAE0' },
-            'brown-warm': '#6B4C3B',
-          },
-          fontFamily: {
-            serif: ['"Playfair Display"', 'Georgia', 'serif'],
-            sans: ['"Inter"', 'system-ui', 'sans-serif'],
-          }
-        }
-      }
-    }
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/tailwind.css" />
+  <link rel="stylesheet" href="/assets/fonts.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -47,18 +26,15 @@
   <style>
     html { scroll-behavior: smooth; }
     .nav-link { position: relative; }
-    .nav-link::after { content:''; position:absolute; bottom:-2px; left:0; width:0; height:1px; background:#C17A6F; transition:width .3s ease; }
+    .nav-link::after { content:''; position:absolute; bottom:-2px; left:0; width:0; height:1px; background:#9C5C52; transition:width .3s ease; }
     .nav-link:hover::after { width:100%; }
-    /* ── BOOKING BUTTON STYLES ─────────────────────────────────────────
-       To update the booking button: search for data-booking="true" across
-       all pages and replace the href value with the final booking URL.
-    ─────────────────────────────────────────────────────────────────── */
-    .btn-primary { background:#C17A6F; color:#fff; padding:.875rem 2rem; border-radius:2px; font-family:'Inter',sans-serif; font-weight:500; font-size:.9rem; letter-spacing:.06em; text-transform:uppercase; display:inline-block; transition:background .25s ease,transform .15s ease,box-shadow .25s ease; }
+    /* Booking button styles */
+    .btn-primary { background:#9C5C52; color:#fff; padding:.875rem 2rem; border-radius:2px; font-family:'Inter',sans-serif; font-weight:500; font-size:.9rem; letter-spacing:.06em; text-transform:uppercase; display:inline-block; transition:background .25s ease,transform .15s ease,box-shadow .25s ease; }
     .btn-primary:hover { background:#A5665C; transform:translateY(-1px); box-shadow:0 4px 16px rgba(193,122,111,.35); }
     .btn-primary:active { transform:translateY(0); }
     .btn-primary:focus-visible { outline:2px solid #C17A6F; outline-offset:3px; }
-    .btn-outline { border:1px solid #C17A6F; color:#C17A6F; padding:.875rem 2rem; border-radius:2px; font-family:'Inter',sans-serif; font-weight:500; font-size:.9rem; letter-spacing:.06em; text-transform:uppercase; display:inline-block; transition:background .25s ease,color .25s ease,transform .15s ease; }
-    .btn-outline:hover { background:#C17A6F; color:#fff; transform:translateY(-1px); }
+    .btn-outline { border:1px solid #C17A6F; color:#9C5C52; padding:.875rem 2rem; border-radius:2px; font-family:'Inter',sans-serif; font-weight:500; font-size:.9rem; letter-spacing:.06em; text-transform:uppercase; display:inline-block; transition:background .25s ease,color .25s ease,transform .15s ease; }
+    .btn-outline:hover { background:#9C5C52; color:#fff; transform:translateY(-1px); }
     .btn-outline:active { transform:translateY(0); }
     .btn-outline:focus-visible { outline:2px solid #C17A6F; outline-offset:3px; }
     .divider-gold { width:48px; height:1px; background:linear-gradient(90deg,transparent,#C9A96E,transparent); }
@@ -68,83 +44,84 @@
     .faq-icon { transition:transform .25s ease; }
     .zone-pill { background:#fff; border:1px solid #E8D5A3; color:#6B4C3B; padding:.4rem 1rem; border-radius:999px; font-size:.8rem; font-weight:500; }
     .zone-pill { display:flex; align-items:center; gap:.625rem; background:#fff; border:1px solid #F2EAE0; border-radius:2px; padding:.75rem 1rem; font-size:.8125rem; font-weight:500; color:#6B4C3B; text-decoration:none; transition:border-color .2s ease,background .2s ease,color .2s ease; }
-    .zone-pill:hover { border-color:#C17A6F; color:#C17A6F; background:#FDF8F5; }
+    .zone-pill:hover { border-color:#9C5C52; color:#9C5C52; background:#FDF8F5; }
     .zone-pill:focus-visible { outline:2px solid #C17A6F; outline-offset:2px; }
-    .zone-pill-icon { width:26px; height:26px; border-radius:50%; background:#EDD8C8; display:flex; align-items:center; justify-content:center; flex-shrink:0; font-size:.65rem; color:#C17A6F; }
+    .zone-pill-icon { width:26px; height:26px; border-radius:50%; background:#EDD8C8; display:flex; align-items:center; justify-content:center; flex-shrink:0; font-size:.65rem; color:#9C5C52; }
     .zone-pill--wide { grid-column:span 2; }
-    .zone-dot { color:#C17A6F; font-size:.6rem; flex-shrink:0; }
+    .zone-dot { color:#9C5C52; font-size:.6rem; flex-shrink:0; }
       /* ── NAV DROPDOWN ──────────────────────────────────── */
     .nav-dropdown { position: relative; }
     .nav-dropdown-menu { position:absolute; top:calc(100%+10px); left:-12px; min-width:210px; background:#fff; border:1px solid #F2EAE0; border-radius:2px; box-shadow:0 8px 28px rgba(107,76,59,.1); opacity:0; visibility:hidden; transition:opacity .18s ease,visibility .18s ease,transform .18s ease; transform:translateY(-4px); z-index:100; }
     .nav-dropdown:hover .nav-dropdown-menu, .nav-dropdown:focus-within .nav-dropdown-menu { opacity:1; visibility:visible; transform:translateY(0); }
     .nav-dropdown-menu a { display:block; padding:.6rem 1rem; font-size:.8rem; color:#6B4C3B; border-bottom:1px solid #F2EAE0; transition:background .15s ease,color .15s ease; }
     .nav-dropdown-menu a:last-child { border-bottom:none; }
-    .nav-dropdown-menu a:hover { background:#FAF5F0; color:#C17A6F; }
+    .nav-dropdown-menu a:hover { background:#FAF5F0; color:#9C5C52; }
     .nav-dropdown-menu a:focus-visible { outline:2px solid #C17A6F; outline-offset:-2px; }
     .nav-dropdown-btn { background:none; border:none; cursor:pointer; font-family:'Inter',sans-serif; font-weight:500; font-size:.875rem; color:rgba(107,76,59,.8); display:flex; align-items:center; gap:3px; padding:0; }
-    .nav-dropdown-btn:hover { color:#C17A6F; }
+    .nav-dropdown-btn:hover { color:#9C5C52; }
     .nav-dropdown-btn:focus-visible { outline:2px solid #C17A6F; outline-offset:3px; border-radius:2px; }
     .nav-dropdown-btn svg { transition:transform .2s ease; }
     .nav-dropdown:hover .nav-dropdown-btn svg, .nav-dropdown:focus-within .nav-dropdown-btn svg { transform:rotate(180deg); }
     /* ── FAQ ITEMS ────────────────────────────────────────────── */
     .faq-item { background:#fff; border:1px solid #E8D5A3; border-radius:2px; overflow:hidden; transition:border-color .2s ease; }
-    .faq-item[open] { border-color:#C17A6F; border-left-width:3px; }
+    .faq-item[open] { border-color:#9C5C52; border-left-width:3px; }
     .faq-item summary:hover { background:#FAF5F0; }
   </style>
+  <link rel="icon" href="/Brand_asset/unnamed.png" type="image/png" />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <script defer src="/assets/site.js"></script>
+  <meta property="og:title" content="Laserontharing Vrouwen Lommel | Jasmin Laser Ontharing" />
+  <meta property="og:description" content="Professionele laserontharing voor vrouwen in Lommel. Benen, oksels, bikinilijn, gelaat en meer. Behandelplan op maat. Vraag een gratis intake aan." />
+  <meta property="og:url" content="https://jasminlaserontharing.be/laserontharing-vrouwen" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="nl_BE" />
+<link rel="stylesheet" href="/assets/boutique.css">
 </head>
-<body class="bg-[#FAF5F0] font-sans text-[#6B4C3B] antialiased">
+<body data-view="service" class="bg-[#FAF5F0] font-sans text-[#6B4C3B] antialiased">
 
   <!-- ─── NAV ─────────────────────────────────────────────────────── -->
-  <header class="sticky top-0 z-50 bg-[#FAF5F0]/95 backdrop-blur-sm border-b border-[#E8D5A3]/40">
-    <div class="max-w-6xl mx-auto px-5 py-4 flex items-center justify-between">
-      <a href="/" class="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C17A6F] rounded">
-        <img src="Brand_asset/unnamed.png" alt="Jasmin Laser Ontharing logo" class="h-11 w-11 rounded-full object-cover" />
-        <span class="font-serif text-lg text-[#6B4C3B] leading-tight hidden sm:block">
-          Jasmin<br /><span class="text-xs tracking-[.15em] text-[#C17A6F] uppercase font-sans font-medium">Laser Ontharing</span>
-        </span>
-      </a>
-      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-[#6B4C3B]/80">
-        <div class="nav-dropdown">
-          <button class="nav-dropdown-btn">
-            Diensten
-            <svg width="10" height="7" viewBox="0 0 10 7" fill="none" aria-hidden="true"><path d="M1 1.5l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-          <div class="nav-dropdown-menu" role="menu">
-            <a href="laserontharing-vrouwen.html" role="menuitem">Laserontharing Vrouwen</a>
-            <a href="laserontharing-mannen.html" role="menuitem">Laserontharing Mannen</a>
-            <a href="laserontharing-intieme-zones.html" role="menuitem">Intieme Zones</a>
-            <a href="laserontharing-full-body.html" role="menuitem">Full Body Pakket</a>
-          </div>
-        </div>
-        <a href="prijzen.html" class="nav-link hover:text-[#C17A6F] transition-colors">Prijzen</a>
-        <a href="faq.html" class="nav-link hover:text-[#C17A6F] transition-colors">FAQ</a>
-        <a href="over-ons.html" class="nav-link hover:text-[#C17A6F] transition-colors">Over ons</a>
-        <a href="contact.html" class="nav-link hover:text-[#C17A6F] transition-colors">Contact</a>
+  <a class="skip-link" href="#main-content">Naar inhoud</a>
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="site-brand" href="/" aria-label="Jasmin Laser Ontharing – home">
+      <img src="/Brand_asset/unnamed.png" alt="" width="44" height="44" />
+      <span class="brand-copy">Jasmin<span>Laser Ontharing</span></span>
+    </a>
+
+    <a class="site-book" href="/contact#intake" data-booking="true">Gratis intake</a>
+    <details class="site-nav-mobile"><summary><span class="menu-icon" aria-hidden="true"></span><span>Menu</span></summary>
+      <nav class="site-mobile-panel" aria-label="Hoofdnavigatie">
+        <a href="/">Home</a>
+        <a href="/laserontharing-vrouwen" aria-current="page">Laserontharing vrouwen</a>
+<a href="/laserontharing-mannen">Laserontharing mannen</a>
+<a href="/laserontharing-intieme-zones">Intieme zones</a>
+<a href="/laserontharing-full-body">Full body</a>
+        <a href="/prijzen">Prijzen</a>
+<a href="/faq">FAQ</a>
+<a href="/over-ons">Over ons</a>
+<a href="/contact">Contact</a>
       </nav>
-      <!-- BOOKING BUTTON: update href below when booking tool is ready -->
-      <a href="mailto:info@jasminlaserontharing.be?subject=Intake%20aanvragen" data-booking="true" class="btn-primary text-xs sm:text-sm">
-        Boek je afspraak
-      </a>
-    </div>
-  </header>
+    </details>
+  </div>
+</header>
 
   <!-- ─── PAGE HEADER ──────────────────────────────────────────────── -->
   <section class="bg-[#F2EAE0] py-14 px-5 border-b border-[#E8D5A3]/40">
     <div class="max-w-6xl mx-auto">
-      <nav class="text-xs text-[#6B4C3B]/50 mb-4" aria-label="Breadcrumb">
-        <a href="/" class="hover:text-[#C17A6F] transition-colors">Home</a>
+      <nav class="text-xs text-[#6B4C3B]/90 mb-4" aria-label="Breadcrumb">
+        <a href="/" class="hover:text-[#9C5C52] transition-colors">Home</a>
         <span class="mx-2">›</span>
-        <span class="text-[#C17A6F]">Laserontharing Vrouwen</span>
+        <span class="text-[#9C5C52]">Laserontharing Vrouwen</span>
       </nav>
-      <p class="text-xs tracking-[.2em] uppercase text-[#C17A6F] font-medium mb-3">Behandeling voor vrouwen · Lommel</p>
-      <h1 class="font-serif text-4xl md:text-5xl text-[#6B4C3B] mb-4">Laserontharing Vrouwen Lommel</h1>
-      <p class="text-base text-[#6B4C3B]/70 max-w-2xl leading-relaxed">
+      
+      <h1 class="font-serif text-4xl md:text-5xl text-[#6B4C3B] mb-4">Laserontharing voor vrouwen in Lommel</h1>
+      <p class="text-base text-[#6B4C3B]/90 max-w-2xl leading-relaxed">
         Zachte, effectieve en langdurige haarreductie — afgestemd op jouw huid en haartype. Bij Jasmin Laser Ontharing in Lommel behandelen we alle zones, van benen en oksels tot bikinilijn en gelaat.
       </p>
-    </div>
+    <a class="btn-primary" href="/contact#intake">Vraag een gratis intake aan</a></div>
   </section>
 
-  <main>
+  <main id="main-content" tabindex="-1">
 
     <!-- ─── INTRO ────────────────────────────────────────────────── -->
     <section class="py-16 px-5 bg-[#FAF5F0]">
@@ -152,38 +129,38 @@
         <div>
           <h2 class="font-serif text-3xl text-[#6B4C3B] mb-5">Eindelijk vrij van ongewenst haar</h2>
           <div class="divider-gold mb-6" style="margin-left:0;"></div>
-          <p class="text-sm text-[#6B4C3B]/70 leading-relaxed mb-4">
+          <p class="text-sm text-[#6B4C3B]/90 leading-relaxed mb-4">
             Scheren, epileren, harsen — het vraagt tijd en de resultaten zijn tijdelijk. Laserontharing biedt een duurzamer alternatief: na een behandelreeks is de haargroei sterk verminderd en blijft de huid glad voor langere tijd.
           </p>
-          <p class="text-sm text-[#6B4C3B]/70 leading-relaxed mb-4">
+          <p class="text-sm text-[#6B4C3B]/90 leading-relaxed mb-4">
             Bij Jasmin Laser Ontharing in Lommel werken we met een persoonlijk behandelplan. We kijken naar jouw huidtype, haarkleur en de zone die je wilt behandelen — zodat het resultaat zo goed mogelijk aansluit bij jouw verwachtingen.
           </p>
-          <p class="text-sm text-[#6B4C3B]/70 leading-relaxed mb-8">
-            Klanten komen niet alleen uit Lommel, maar ook uit <a href="laserontharing-mol.html" class="text-[#C17A6F] hover:underline">Mol</a>, <a href="laserontharing-pelt.html" class="text-[#C17A6F] hover:underline">Pelt</a>, <a href="laserontharing-leopoldsburg.html" class="text-[#C17A6F] hover:underline">Leopoldsburg</a> en de omliggende regio.
+          <p class="text-sm text-[#6B4C3B]/90 leading-relaxed mb-8">
+            Klanten komen niet alleen uit Lommel, maar ook uit <a href="/laserontharing-mol" class="text-[#9C5C52] hover:underline">Mol</a>, <a href="/laserontharing-pelt" class="text-[#9C5C52] hover:underline">Pelt</a>, <a href="/laserontharing-leopoldsburg" class="text-[#9C5C52] hover:underline">Leopoldsburg</a> en de omliggende regio.
           </p>
-          <!-- BOOKING BUTTON: update href below when booking tool is ready -->
-          <a href="mailto:info@jasminlaserontharing.be?subject=Intake%20Laserontharing%20Vrouwen" data-booking="true" class="btn-primary">
+          
+          <a href="/contact?behandeling=vrouwen#intake" data-booking="true" class="btn-primary">
             Vraag een gratis intake aan
           </a>
         </div>
         <!-- Zones -->
         <div>
-          <p class="text-xs tracking-[.18em] uppercase text-[#C17A6F] font-medium mb-3">Welke zones behandelen we?</p>
+          <p class="text-xs tracking-[.18em] uppercase text-[#9C5C52] font-medium mb-3">Welke zones behandelen we?</p>
           <h3 class="font-serif text-2xl text-[#6B4C3B] mb-2">Behandelbare zones</h3>
           <div class="divider-gold mb-6" style="margin-left:0;"></div>
           <div class="grid grid-cols-2 gap-2">
-            <a href="prijzen.html#benen" class="zone-pill"><span class="zone-pill-icon">✦</span><span>Benen (volledig)</span></a>
-            <a href="prijzen.html#benen" class="zone-pill"><span class="zone-pill-icon">✦</span><span>Onderbenen</span></a>
-            <a href="prijzen.html#bovenlichaam" class="zone-pill"><span class="zone-pill-icon">✦</span><span>Oksels</span></a>
-            <a href="laserontharing-intieme-zones.html" class="zone-pill"><span class="zone-pill-icon">✦</span><span>Bikinilijn</span></a>
-            <a href="laserontharing-intieme-zones.html" class="zone-pill"><span class="zone-pill-icon">✦</span><span>Brazilian</span></a>
-            <a href="prijzen.html#gezicht" class="zone-pill"><span class="zone-pill-icon">✦</span><span>Gelaat</span></a>
-            <a href="prijzen.html#gezicht" class="zone-pill"><span class="zone-pill-icon">✦</span><span>Bovenlip &amp; kin</span></a>
-            <a href="prijzen.html#bovenlichaam" class="zone-pill"><span class="zone-pill-icon">✦</span><span>Armen</span></a>
-            <a href="prijzen.html#bovenlichaam" class="zone-pill"><span class="zone-pill-icon">✦</span><span>Buik</span></a>
-            <a href="laserontharing-full-body.html" class="zone-pill zone-pill--wide"><span class="zone-pill-icon">✦</span><span>Combinatiezones op maat →</span></a>
+            <a href="/prijzen#v-onder" class="zone-pill"><span class="ornament" aria-hidden="true"></span><span>Benen (volledig)</span></a>
+            <a href="/prijzen#v-onder" class="zone-pill"><span class="ornament" aria-hidden="true"></span><span>Onderbenen</span></a>
+            <a href="/prijzen#v-boven" class="zone-pill"><span class="ornament" aria-hidden="true"></span><span>Oksels</span></a>
+            <a href="/laserontharing-intieme-zones" class="zone-pill"><span class="ornament" aria-hidden="true"></span><span>Bikinilijn</span></a>
+            <a href="/laserontharing-intieme-zones" class="zone-pill"><span class="ornament" aria-hidden="true"></span><span>Brazilian</span></a>
+            <a href="/prijzen#v-gezicht" class="zone-pill"><span class="ornament" aria-hidden="true"></span><span>Gelaat</span></a>
+            <a href="/prijzen#v-gezicht" class="zone-pill"><span class="ornament" aria-hidden="true"></span><span>Bovenlip &amp; kin</span></a>
+            <a href="/prijzen#v-boven" class="zone-pill"><span class="ornament" aria-hidden="true"></span><span>Armen</span></a>
+            <a href="/prijzen#v-boven" class="zone-pill"><span class="ornament" aria-hidden="true"></span><span>Buik</span></a>
+            <a href="/laserontharing-full-body" class="zone-pill zone-pill--wide"><span class="ornament" aria-hidden="true"></span><span>Combinatiezones op maat →</span></a>
           </div>
-          <p class="text-xs text-[#6B4C3B]/50 mt-4 leading-relaxed">Niet zeker welke zone of combinatie past? Dat bespreken we tijdens de gratis intake.</p>
+          <p class="text-xs text-[#6B4C3B]/90 mt-4 leading-relaxed">Niet zeker welke zone of combinatie past? Dat bespreken we tijdens de gratis intake.</p>
         </div>
       </div>
     </section>
@@ -192,38 +169,38 @@
     <section class="py-16 px-5 bg-white">
       <div class="max-w-6xl mx-auto">
         <div class="text-center mb-12">
-          <p class="text-xs tracking-[.2em] uppercase text-[#C17A6F] font-medium mb-3">Het proces</p>
+          <p class="text-xs tracking-[.2em] uppercase text-[#9C5C52] font-medium mb-3">Het proces</p>
           <h2 class="font-serif text-3xl text-[#6B4C3B] mb-4">Wat je kunt verwachten</h2>
           <div class="divider-gold mx-auto"></div>
         </div>
         <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
           <div class="text-center">
             <div class="w-12 h-12 rounded-full bg-[#EDD8C8] flex items-center justify-center mx-auto mb-4">
-              <span class="font-serif text-[#C17A6F] font-semibold">1</span>
+              <span class="font-serif text-[#9C5C52] font-semibold">1</span>
             </div>
             <h3 class="font-medium text-sm text-[#6B4C3B] mb-2">Gratis intake</h3>
-            <p class="text-xs text-[#6B4C3B]/65 leading-relaxed">We bespreken jouw wensen, bekijken huidtype en haarkleur, en stellen een realistisch behandelplan op.</p>
+            <p class="text-xs text-[#6B4C3B]/90 leading-relaxed">We bespreken jouw wensen, bekijken huidtype en haarkleur, en stellen een realistisch behandelplan op.</p>
           </div>
           <div class="text-center">
             <div class="w-12 h-12 rounded-full bg-[#EDD8C8] flex items-center justify-center mx-auto mb-4">
-              <span class="font-serif text-[#C17A6F] font-semibold">2</span>
+              <span class="font-serif text-[#9C5C52] font-semibold">2</span>
             </div>
             <h3 class="font-medium text-sm text-[#6B4C3B] mb-2">Voorbereiding</h3>
-            <p class="text-xs text-[#6B4C3B]/65 leading-relaxed">Scheer de zone 24u voor de behandeling. Geen zelfbruiner, parfum of zonneblootstelling op de behandeldag.</p>
+            <p class="text-xs text-[#6B4C3B]/90 leading-relaxed">Scheer de zone 24u voor de behandeling. Geen zelfbruiner, parfum of zonneblootstelling op de behandeldag.</p>
           </div>
           <div class="text-center">
             <div class="w-12 h-12 rounded-full bg-[#EDD8C8] flex items-center justify-center mx-auto mb-4">
-              <span class="font-serif text-[#C17A6F] font-semibold">3</span>
+              <span class="font-serif text-[#9C5C52] font-semibold">3</span>
             </div>
             <h3 class="font-medium text-sm text-[#6B4C3B] mb-2">De behandeling</h3>
-            <p class="text-xs text-[#6B4C3B]/65 leading-relaxed">De laser richt zich op de haarfollikel. De meeste klanten voelen een licht tintelend gevoel. Duur varieert per zone.</p>
+            <p class="text-xs text-[#6B4C3B]/90 leading-relaxed">De laser richt zich op de haarfollikel. De meeste klanten voelen een licht tintelend gevoel. Duur varieert per zone.</p>
           </div>
           <div class="text-center">
             <div class="w-12 h-12 rounded-full bg-[#EDD8C8] flex items-center justify-center mx-auto mb-4">
-              <span class="font-serif text-[#C17A6F] font-semibold">4</span>
+              <span class="font-serif text-[#9C5C52] font-semibold">4</span>
             </div>
             <h3 class="font-medium text-sm text-[#6B4C3B] mb-2">Nazorg & vervolg</h3>
-            <p class="text-xs text-[#6B4C3B]/65 leading-relaxed">Na elke sessie is de haargroei iets minder. Na 6–8 behandelingen is de reductie duidelijk merkbaar.</p>
+            <p class="text-xs text-[#6B4C3B]/90 leading-relaxed">Na elke sessie is de haargroei iets minder. Na 6–8 behandelingen is de reductie duidelijk merkbaar.</p>
           </div>
         </div>
       </div>
@@ -237,24 +214,24 @@
         <div class="grid sm:grid-cols-2 gap-5">
           <div class="bg-white border border-[#E8D5A3] rounded-sm p-6">
             <h3 class="font-medium text-sm text-[#6B4C3B] mb-3">Geschikt voor</h3>
-            <ul class="space-y-2 text-sm text-[#6B4C3B]/70">
-              <li class="flex gap-2"><span class="text-[#C17A6F] flex-shrink-0">✓</span> Donker haar op lichtere huid (beste resultaten)</li>
-              <li class="flex gap-2"><span class="text-[#C17A6F] flex-shrink-0">✓</span> Vrouwen die willen stoppen met scheren of epileren</li>
-              <li class="flex gap-2"><span class="text-[#C17A6F] flex-shrink-0">✓</span> Gevoelige zones waar harsen ongemakkelijk is</li>
-              <li class="flex gap-2"><span class="text-[#C17A6F] flex-shrink-0">✓</span> Ingroeiende haartjes na andere ontharingsmethoden</li>
+            <ul class="space-y-2 text-sm text-[#6B4C3B]/90">
+              <li class="flex gap-2"><span class="text-[#9C5C52] flex-shrink-0">✓</span> Donker haar op lichtere huid (beste resultaten)</li>
+              <li class="flex gap-2"><span class="text-[#9C5C52] flex-shrink-0">✓</span> Vrouwen die willen stoppen met scheren of epileren</li>
+              <li class="flex gap-2"><span class="text-[#9C5C52] flex-shrink-0">✓</span> Gevoelige zones waar harsen ongemakkelijk is</li>
+              <li class="flex gap-2"><span class="text-[#9C5C52] flex-shrink-0">✓</span> Ingroeiende haartjes na andere ontharingsmethoden</li>
             </ul>
           </div>
           <div class="bg-[#F2EAE0] border border-[#E8D5A3] rounded-sm p-6">
             <h3 class="font-medium text-sm text-[#6B4C3B] mb-3">Bespreek vooraf bij</h3>
-            <ul class="space-y-2 text-sm text-[#6B4C3B]/70">
-              <li class="flex gap-2"><span class="text-[#6B4C3B]/40 flex-shrink-0">○</span> Zwangerschap of borstvoeding</li>
-              <li class="flex gap-2"><span class="text-[#6B4C3B]/40 flex-shrink-0">○</span> Bepaalde medicatie (fotosensitiviteit)</li>
-              <li class="flex gap-2"><span class="text-[#6B4C3B]/40 flex-shrink-0">○</span> Recente zonneblootstelling of bruining</li>
-              <li class="flex gap-2"><span class="text-[#6B4C3B]/40 flex-shrink-0">○</span> Specifieke huidaandoeningen</li>
+            <ul class="space-y-2 text-sm text-[#6B4C3B]/90">
+              <li class="flex gap-2"><span class="ornament" aria-hidden="true"></span> Zwangerschap of borstvoeding</li>
+              <li class="flex gap-2"><span class="ornament" aria-hidden="true"></span> Bepaalde medicatie (fotosensitiviteit)</li>
+              <li class="flex gap-2"><span class="ornament" aria-hidden="true"></span> Recente zonneblootstelling of bruining</li>
+              <li class="flex gap-2"><span class="ornament" aria-hidden="true"></span> Specifieke huidaandoeningen</li>
             </ul>
           </div>
         </div>
-        <p class="text-sm text-[#6B4C3B]/65 mt-6 leading-relaxed">
+        <p class="text-sm text-[#6B4C3B]/90 mt-6 leading-relaxed">
           Niet zeker of laserontharing voor jou geschikt is? Vraag een gratis intake aan — we bespreken samen jouw situatie zonder verdere verplichtingen.
         </p>
       </div>
@@ -264,7 +241,7 @@
     <section class="py-16 px-5 bg-white">
       <div class="max-w-3xl mx-auto">
         <div class="text-center mb-10">
-          <p class="text-xs tracking-[.2em] uppercase text-[#C17A6F] font-medium mb-3">Veelgestelde vragen</p>
+          <p class="text-xs tracking-[.2em] uppercase text-[#9C5C52] font-medium mb-3">Veelgestelde vragen</p>
           <h2 class="font-serif text-3xl text-[#6B4C3B] mb-4">FAQ — Laserontharing Vrouwen</h2>
           <div class="divider-gold mx-auto"></div>
         </div>
@@ -272,36 +249,36 @@
           <details class="faq-item bg-[#FAF5F0] rounded-sm border border-[#F2EAE0]">
             <summary class="flex items-center justify-between gap-4 px-6 py-5 hover:bg-[#F2EAE0]/50 transition-colors">
               <span class="font-medium text-[#6B4C3B] text-sm">Hoeveel sessies heb ik nodig voor mijn benen?</span>
-              <span class="faq-icon text-[#C17A6F] text-xl font-light flex-shrink-0">+</span>
+              <span class="faq-icon text-[#9C5C52] text-xl font-light flex-shrink-0">+</span>
             </summary>
-            <div class="px-6 pb-5 pt-1 text-sm text-[#6B4C3B]/70 leading-relaxed">
+            <div class="px-6 pb-5 pt-1 text-sm text-[#6B4C3B]/90 leading-relaxed">
               Gemiddeld zijn 6 tot 8 sessies nodig voor de benen, met tussenpozen van 6 tot 8 weken. De exacte aantallen hangen af van jouw haarkleur, huidtype en haargroei. Na de intake kunnen we je een realistischere inschatting geven.
             </div>
           </details>
           <details class="faq-item bg-[#FAF5F0] rounded-sm border border-[#F2EAE0]">
             <summary class="flex items-center justify-between gap-4 px-6 py-5 hover:bg-[#F2EAE0]/50 transition-colors">
               <span class="font-medium text-[#6B4C3B] text-sm">Kan ik meerdere zones tegelijk laten behandelen?</span>
-              <span class="faq-icon text-[#C17A6F] text-xl font-light flex-shrink-0">+</span>
+              <span class="faq-icon text-[#9C5C52] text-xl font-light flex-shrink-0">+</span>
             </summary>
-            <div class="px-6 pb-5 pt-1 text-sm text-[#6B4C3B]/70 leading-relaxed">
-              Ja, combinatiezones zijn zeker mogelijk en vaak voordeliger. Bekijk ook ons <a href="laserontharing-full-body.html" class="text-[#C17A6F] hover:underline">full body pakket</a> als je meerdere zones wilt aanpakken.
+            <div class="px-6 pb-5 pt-1 text-sm text-[#6B4C3B]/90 leading-relaxed">
+              Ja, combinatiezones zijn zeker mogelijk en vaak voordeliger. Bekijk ook ons <a href="/laserontharing-full-body" class="text-[#9C5C52] hover:underline">full body pakket</a> als je meerdere zones wilt aanpakken.
             </div>
           </details>
           <details class="faq-item bg-[#FAF5F0] rounded-sm border border-[#F2EAE0]">
             <summary class="flex items-center justify-between gap-4 px-6 py-5 hover:bg-[#F2EAE0]/50 transition-colors">
               <span class="font-medium text-[#6B4C3B] text-sm">Is laserontharing op het gelaat veilig?</span>
-              <span class="faq-icon text-[#C17A6F] text-xl font-light flex-shrink-0">+</span>
+              <span class="faq-icon text-[#9C5C52] text-xl font-light flex-shrink-0">+</span>
             </summary>
-            <div class="px-6 pb-5 pt-1 text-sm text-[#6B4C3B]/70 leading-relaxed">
+            <div class="px-6 pb-5 pt-1 text-sm text-[#6B4C3B]/90 leading-relaxed">
               Gelaatsbehandeling is goed mogelijk, maar vraagt om bijzondere aandacht — zeker voor zones als bovenlip, kin en wangen. We bespreken dit uitgebreid tijdens de intake om veiligheid en comfort te garanderen.
             </div>
           </details>
           <details class="faq-item bg-[#FAF5F0] rounded-sm border border-[#F2EAE0]">
             <summary class="flex items-center justify-between gap-4 px-6 py-5 hover:bg-[#F2EAE0]/50 transition-colors">
               <span class="font-medium text-[#6B4C3B] text-sm">Wat zijn de resultaten na de behandeling?</span>
-              <span class="faq-icon text-[#C17A6F] text-xl font-light flex-shrink-0">+</span>
+              <span class="faq-icon text-[#9C5C52] text-xl font-light flex-shrink-0">+</span>
             </summary>
-            <div class="px-6 pb-5 pt-1 text-sm text-[#6B4C3B]/70 leading-relaxed">
+            <div class="px-6 pb-5 pt-1 text-sm text-[#6B4C3B]/90 leading-relaxed">
               Na een volledige reeks ervaren de meeste klanten een sterke en langdurige haarreductie. Resultaten variëren per persoon — factoren zoals hormoonschommelingen kunnen invloed hebben. Een jaarlijkse onderhoudssessie kan het resultaat onderhouden.
             </div>
           </details>
@@ -313,13 +290,13 @@
     <section class="py-14 px-5 bg-[#FAF5F0] border-t border-[#E8D5A3]/40">
       <div class="max-w-4xl mx-auto">
         <h2 class="font-serif text-2xl text-[#6B4C3B] mb-4">Laserontharing vrouwen in jouw buurt</h2>
-        <p class="text-sm text-[#6B4C3B]/65 mb-6 leading-relaxed">
+        <p class="text-sm text-[#6B4C3B]/90 mb-6 leading-relaxed">
           Ons salon in Lommel is goed bereikbaar vanuit de hele regio. Klanten voor laserontharing vrouwen komen ook uit:
         </p>
         <div class="flex flex-wrap gap-3">
-          <a href="laserontharing-mol.html" class="inline-block border border-[#E8D5A3] text-[#6B4C3B] bg-white px-4 py-2 text-sm font-medium rounded-sm hover:bg-[#C17A6F] hover:border-[#C17A6F] hover:text-white transition-colors">Laserontharing Mol</a>
-          <a href="laserontharing-pelt.html" class="inline-block border border-[#E8D5A3] text-[#6B4C3B] bg-white px-4 py-2 text-sm font-medium rounded-sm hover:bg-[#C17A6F] hover:border-[#C17A6F] hover:text-white transition-colors">Laserontharing Pelt</a>
-          <a href="laserontharing-leopoldsburg.html" class="inline-block border border-[#E8D5A3] text-[#6B4C3B] bg-white px-4 py-2 text-sm font-medium rounded-sm hover:bg-[#C17A6F] hover:border-[#C17A6F] hover:text-white transition-colors">Laserontharing Leopoldsburg</a>
+          <a href="/laserontharing-mol" class="inline-block border border-[#E8D5A3] text-[#6B4C3B] bg-white px-4 py-2 text-sm font-medium rounded-sm hover:bg-[#9C5C52] hover:border-[#C17A6F] hover:text-white transition-colors">Laserontharing Mol</a>
+          <a href="/laserontharing-pelt" class="inline-block border border-[#E8D5A3] text-[#6B4C3B] bg-white px-4 py-2 text-sm font-medium rounded-sm hover:bg-[#9C5C52] hover:border-[#C17A6F] hover:text-white transition-colors">Laserontharing Pelt</a>
+          <a href="/laserontharing-leopoldsburg" class="inline-block border border-[#E8D5A3] text-[#6B4C3B] bg-white px-4 py-2 text-sm font-medium rounded-sm hover:bg-[#9C5C52] hover:border-[#C17A6F] hover:text-white transition-colors">Laserontharing Leopoldsburg</a>
         </div>
       </div>
     </section>
@@ -329,17 +306,17 @@
       <div class="max-w-4xl mx-auto">
         <h2 class="font-serif text-2xl text-[#6B4C3B] mb-6">Gerelateerde behandelingen</h2>
         <div class="grid sm:grid-cols-3 gap-5">
-          <a href="laserontharing-intieme-zones.html" class="block border border-[#E8D5A3] bg-[#FAF5F0] rounded-sm p-5 hover:border-[#C17A6F] transition-colors group">
-            <h3 class="font-medium text-sm text-[#6B4C3B] group-hover:text-[#C17A6F] transition-colors mb-1">Intieme Zones</h3>
-            <p class="text-xs text-[#6B4C3B]/60">Bikinilijn, Brazilian en meer.</p>
+          <a href="/laserontharing-intieme-zones" class="block border border-[#E8D5A3] bg-[#FAF5F0] rounded-sm p-5 hover:border-[#C17A6F] transition-colors group">
+            <h3 class="font-medium text-sm text-[#6B4C3B] group-hover:text-[#9C5C52] transition-colors mb-1">Intieme Zones</h3>
+            <p class="text-xs text-[#6B4C3B]/90">Bikinilijn, Brazilian en meer.</p>
           </a>
-          <a href="laserontharing-full-body.html" class="block border border-[#E8D5A3] bg-[#FAF5F0] rounded-sm p-5 hover:border-[#C17A6F] transition-colors group">
-            <h3 class="font-medium text-sm text-[#6B4C3B] group-hover:text-[#C17A6F] transition-colors mb-1">Full Body Pakket</h3>
-            <p class="text-xs text-[#6B4C3B]/60">Meerdere zones tegelijk behandelen.</p>
+          <a href="/laserontharing-full-body" class="block border border-[#E8D5A3] bg-[#FAF5F0] rounded-sm p-5 hover:border-[#C17A6F] transition-colors group">
+            <h3 class="font-medium text-sm text-[#6B4C3B] group-hover:text-[#9C5C52] transition-colors mb-1">Full Body Pakket</h3>
+            <p class="text-xs text-[#6B4C3B]/90">Meerdere zones tegelijk behandelen.</p>
           </a>
-          <a href="laserontharing-mannen.html" class="block border border-[#E8D5A3] bg-[#FAF5F0] rounded-sm p-5 hover:border-[#C17A6F] transition-colors group">
-            <h3 class="font-medium text-sm text-[#6B4C3B] group-hover:text-[#C17A6F] transition-colors mb-1">Laserontharing Mannen</h3>
-            <p class="text-xs text-[#6B4C3B]/60">Rug, borst, buik en meer.</p>
+          <a href="/laserontharing-mannen" class="block border border-[#E8D5A3] bg-[#FAF5F0] rounded-sm p-5 hover:border-[#C17A6F] transition-colors group">
+            <h3 class="font-medium text-sm text-[#6B4C3B] group-hover:text-[#9C5C52] transition-colors mb-1">Laserontharing Mannen</h3>
+            <p class="text-xs text-[#6B4C3B]/90">Rug, borst, buik en meer.</p>
           </a>
         </div>
       </div>
@@ -351,8 +328,8 @@
         <h2 class="font-serif text-3xl md:text-4xl text-white mb-4">Klaar voor een gladde huid?</h2>
         <p class="text-white/80 mb-8 text-base leading-relaxed">Vraag vrijblijvend een gratis intake aan. We bespreken jouw zones en stellen een behandelplan op maat voor je op.</p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
-          <!-- BOOKING BUTTON: update href below when booking tool is ready -->
-          <a href="mailto:info@jasminlaserontharing.be?subject=Intake%20Laserontharing%20Vrouwen" data-booking="true" class="bg-white text-[#C17A6F] font-medium text-sm tracking-widest uppercase px-8 py-4 rounded-sm hover:bg-[#FAF5F0] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">
+          
+          <a href="/contact?behandeling=vrouwen#intake" data-booking="true" class="bg-white text-[#9C5C52] font-medium text-sm tracking-widest uppercase px-8 py-4 rounded-sm hover:bg-[#FAF5F0] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">
             Gratis intake aanvragen
           </a>
           <a href="tel:+32489435081" class="border border-white/60 text-white font-medium text-sm tracking-widest uppercase px-8 py-4 rounded-sm hover:bg-white/10 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">
@@ -369,14 +346,14 @@
     <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10">
       <div>
         <div class="flex items-center gap-3 mb-5">
-          <img src="Brand_asset/unnamed.png" alt="Jasmin Laser Ontharing logo" class="h-10 w-10 rounded-full object-cover opacity-90" />
+          <img src="/Brand_asset/unnamed.png" alt="Jasmin Laser Ontharing logo" class="h-10 w-10 rounded-full object-cover opacity-90"  width="97" height="97" />
           <span class="font-serif text-base text-[#FAF5F0]">Jasmin Laser Ontharing</span>
         </div>
-        <p class="text-xs leading-relaxed text-[#FAF5F0]/60 max-w-xs">Professionele laserontharing in Lommel. Gespecialiseerd, persoonlijk en lokaal.</p>
+        <p class="text-xs leading-relaxed text-[#FAF5F0]/90 max-w-xs">Professionele laserontharing in Lommel. Gespecialiseerd, persoonlijk en lokaal.</p>
       </div>
       <div>
         <h3 class="font-serif text-sm text-[#FAF5F0] mb-4 tracking-wide">Contact</h3>
-        <address class="not-italic text-xs text-[#FAF5F0]/70 leading-loose space-y-1">
+        <address class="not-italic text-xs text-[#FAF5F0]/90 leading-loose space-y-1">
           <p>Jasmin Laser Ontharing</p>
           <p>Sperwerstraat 10</p>
           <p>3920 Lommel, België</p>
@@ -386,23 +363,23 @@
       </div>
       <div>
         <h3 class="font-serif text-sm text-[#FAF5F0] mb-4 tracking-wide">Pagina's</h3>
-        <ul class="space-y-2 text-xs text-[#FAF5F0]/70">
-          <li><a href="laserontharing-vrouwen.html" class="text-[#E8D5A3]" aria-current="page">Laserontharing Vrouwen</a></li>
-          <li><a href="laserontharing-mannen.html" class="hover:text-[#E8D5A3] transition-colors">Laserontharing Mannen</a></li>
-          <li><a href="laserontharing-intieme-zones.html" class="hover:text-[#E8D5A3] transition-colors">Intieme Zones</a></li>
-          <li><a href="laserontharing-full-body.html" class="hover:text-[#E8D5A3] transition-colors">Full Body Pakket</a></li>
-          <li class="pt-2 border-t border-[#FAF5F0]/10 mt-2"><a href="laserontharing-mol.html" class="hover:text-[#E8D5A3] transition-colors">Laserontharing Mol</a></li>
-          <li><a href="laserontharing-pelt.html" class="hover:text-[#E8D5A3] transition-colors">Laserontharing Pelt</a></li>
-          <li><a href="laserontharing-leopoldsburg.html" class="hover:text-[#E8D5A3] transition-colors">Laserontharing Leopoldsburg</a></li>
-          <li class="pt-2 border-t border-[#FAF5F0]/10 mt-2"><a href="prijzen.html" class="hover:text-[#E8D5A3] transition-colors">Prijzen</a></li>
-          <li><a href="faq.html" class="hover:text-[#E8D5A3] transition-colors">FAQ</a></li>
-          <li><a href="over-ons.html" class="hover:text-[#E8D5A3] transition-colors">Over ons</a></li>
+        <ul class="space-y-2 text-xs text-[#FAF5F0]/90">
+          <li><a href="/laserontharing-vrouwen" class="text-[#E8D5A3]" aria-current="page">Laserontharing Vrouwen</a></li>
+          <li><a href="/laserontharing-mannen" class="hover:text-[#E8D5A3] transition-colors">Laserontharing Mannen</a></li>
+          <li><a href="/laserontharing-intieme-zones" class="hover:text-[#E8D5A3] transition-colors">Intieme Zones</a></li>
+          <li><a href="/laserontharing-full-body" class="hover:text-[#E8D5A3] transition-colors">Full Body Pakket</a></li>
+          <li class="pt-2 border-t border-[#FAF5F0]/10 mt-2"><a href="/laserontharing-mol" class="hover:text-[#E8D5A3] transition-colors">Laserontharing Mol</a></li>
+          <li><a href="/laserontharing-pelt" class="hover:text-[#E8D5A3] transition-colors">Laserontharing Pelt</a></li>
+          <li><a href="/laserontharing-leopoldsburg" class="hover:text-[#E8D5A3] transition-colors">Laserontharing Leopoldsburg</a></li>
+          <li class="pt-2 border-t border-[#FAF5F0]/10 mt-2"><a href="/prijzen" class="hover:text-[#E8D5A3] transition-colors">Prijzen</a></li>
+          <li><a href="/faq" class="hover:text-[#E8D5A3] transition-colors">FAQ</a></li>
+          <li><a href="/over-ons" class="hover:text-[#E8D5A3] transition-colors">Over ons</a></li>
         </ul>
       </div>
     </div>
-    <div class="max-w-6xl mx-auto border-t border-[#FAF5F0]/10 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#FAF5F0]/40">
+    <div class="max-w-6xl mx-auto border-t border-[#FAF5F0]/10 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#FAF5F0]/90">
       <p>© 2026 Jasmin Laser Ontharing · Lommel</p>
-      <a href="privacybeleid.html" class="hover:text-[#FAF5F0]/70 transition-colors">Privacybeleid</a>
+      <a href="/privacybeleid" class="hover:text-[#FAF5F0]/90 transition-colors">Privacybeleid</a>
     </div>
   </footer>
 
