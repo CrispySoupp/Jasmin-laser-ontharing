@@ -1,5 +1,10 @@
 node_modules/
+dist/
 temporary screenshots/
-*.png
-*.jpg
-*.jpeg
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+!.env.example
+.wrangler/
+*.log
